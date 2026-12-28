@@ -9,7 +9,7 @@
         chatgpt
 
         antigravity-cli
-        ollama-vulkan
+        # ollama-vulkan
         opencode
         # opencode-desktop
 
