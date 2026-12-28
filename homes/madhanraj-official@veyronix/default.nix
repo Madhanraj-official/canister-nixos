@@ -1,4 +1,4 @@
-{}: let
+{...}: let
   username = "madhanraj-official";
   version = "26.11";
   arch = "x86_64";
