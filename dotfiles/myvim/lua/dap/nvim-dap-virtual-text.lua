@@ -1,0 +1,14 @@
+return {
+
+	---------------------------------------------------------------------------
+	-- INLINE VARIABLE VALUES
+	---------------------------------------------------------------------------
+	{
+		"theHamsta/nvim-dap-virtual-text",
+		config = function()
+			require("nvim-dap-virtual-text").setup({
+				commented = true,
+			})
+		end,
+	},
+}

@@ -1,0 +1,210 @@
+layout {
+    // ============================================================
+    // GRUVBOX
+    // ============================================================
+
+    background-color "#282828"
+
+
+    // ============================================================
+    // SPACING
+    // ============================================================
+
+    // Hyprland:
+    // gaps_in  = 2
+    // gaps_out = 2
+
+    gaps 2
+
+
+    // ============================================================
+    // COLUMN FOCUS
+    // ============================================================
+
+    center-focused-column "on-overflow"
+
+    always-center-single-column
+
+
+    // ============================================================
+    // COLUMN GROUPING
+    // ============================================================
+
+    // New columns use tabbed mode.
+    default-column-display "tabbed"
+
+
+    // ============================================================
+    // TAB INDICATOR
+    // ============================================================
+
+    tab-indicator {
+        // Hide indicator when column has only one window.
+        hide-when-single-tab
+
+        // Keep indicator inside the column.
+        place-within-column
+
+        // Distance from window.
+        gap 4
+
+        // Indicator thickness.
+        width 3
+
+        // Indicator length.
+        length total-proportion=0.75
+
+        // Indicator position.
+        position "top"
+
+        // Space between individual tabs.
+        gaps-between-tabs 2
+
+        // Small rounded corners.
+        corner-radius 3
+
+        // Gruvbox active.
+        active-color "#d79921"
+
+        // Gruvbox inactive.
+        inactive-color "#504945"
+
+        // Gruvbox urgent.
+        urgent-color "#cc241d"
+    }
+
+
+    // ============================================================
+    // COLUMN WIDTH PRESETS
+    // ============================================================
+
+    preset-column-widths {
+        // 25%
+        proportion 0.25
+
+        // 33%
+        proportion 0.33333
+
+        // 50%
+        proportion 0.5
+
+        // 66%
+        proportion 0.66667
+
+        // 75%
+        proportion 0.75
+
+        // 100%
+        proportion 1.0
+    }
+
+
+    // ============================================================
+    // WINDOW HEIGHT PRESETS
+    // ============================================================
+
+    preset-window-heights {
+        // 25%
+        proportion 0.25
+
+        // 33%
+        proportion 0.33333
+
+        // 50%
+        proportion 0.5
+
+        // 66%
+        proportion 0.66667
+
+        // 75%
+        proportion 0.75
+
+        // 100%
+        proportion 1.0
+    }
+
+
+    // ============================================================
+    // DEFAULT COLUMN WIDTH
+    // ============================================================
+
+    default-column-width {
+        proportion 0.5
+    }
+
+
+    // ============================================================
+    // FOCUS RING
+    // ============================================================
+
+    focus-ring {
+        width 2
+
+        // Active window.
+        active-color "#d79921"
+
+        // Inactive monitor.
+        inactive-color "#504945"
+
+        // Urgent window.
+        urgent-color "#cc241d"
+    }
+
+
+    // ============================================================
+    // WINDOW BORDER
+    // ============================================================
+
+    border {
+        width 2
+
+        // Active window.
+        active-color "#b16286"
+
+        // Inactive windows.
+        inactive-color "#504945"
+
+        // Urgent window.
+        urgent-color "#cc241d"
+    }
+
+
+    // ============================================================
+    // SHADOW
+    // ============================================================
+
+    shadow {
+        on
+
+        // Similar visual weight to your Hyprland setup.
+        softness 30
+        spread 5
+
+        offset x=0 y=5
+
+        color "#00000088"
+    }
+
+
+    // ============================================================
+    // INSERT HINT
+    // ============================================================
+
+    insert-hint {
+        // Gruvbox orange with transparency.
+        color "#d7992180"
+    }
+
+
+    // ============================================================
+    // WORKSPACE STRUTS
+    // ============================================================
+
+    // 0 = no additional outer space.
+    struts {
+        left 0
+        right 0
+        top 0
+        bottom 0
+    }
+}

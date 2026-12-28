@@ -1,0 +1,14 @@
+# ---------------------------------------------------------
+# File        : {{*file_name*}}
+# Author      : {{*author*}}
+# Email       : {{*email*}}
+# Date        : {{*date*}}
+# Description : GDSCRIPT FUNCTION Template
+# ---------------------------------------------------------
+
+extends Node
+
+func add(a: int, b: int) -> int: return a + b
+
+// {{*cursor*}}
+{{*end*}}

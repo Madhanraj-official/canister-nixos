@@ -1,0 +1,642 @@
+{
+	"file_history":
+	[
+		"/home/madhanraj-official/.config/myvim/templates/java-main.tpl",
+		"/home/madhanraj-official/Documents/AnyDesk/chat/1149292647.txt",
+		"/home/madhanraj-official/.ssh/known_hosts",
+		"/home/madhanraj-official/Videos/nix/nixos/flake.nix",
+		"/home/madhanraj-official/canister_iso_creater/src/os/tilling.ts",
+		"/home/madhanraj-official/canister_iso_creater/src/os/desktop.ts",
+		"/home/madhanraj-official/.config/hypr/keybinds/Super.conf",
+		"/home/madhanraj-official/Videos/nix/nixos/home/madhanraj-official/config/terminal/kitty.nix",
+		"/home/madhanraj-official/Maruthu P Besant Technology.vcf.vcard",
+		"/home/madhanraj-official/Music/Lorien_v0.6.0_Linux/Lorien.pck",
+		"/home/madhanraj-official/Videos/vasanth-app/.env",
+		"/home/madhanraj-official/Documents/vasanth/.env",
+		"/home/madhanraj-official/Documents/vasanth-care-cross-sale-management-system (2)/lib/storage.ts",
+		"/home/madhanraj-official/Documents/vasanth-care-cross-sale-management-system (2)/lib/supabase.ts",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/mymacro/src/lib.rs",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/canister-jsonrpc-server/src/model/types.rs",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/canister-jsonrpc-server/src/model/mod.rs",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/canister-jsonrpc-server/src/model/rpc_status.rs",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/canister-jsonrpc-server/src/endpoint/rpc.rs",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/nixos/modules/ld.nix",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/csh",
+		"/home/madhanraj-official/.config/doom/init.el",
+		"/home/madhanraj-official/Music/init.el",
+		"/home/madhanraj-official/Music/language.el",
+		"/home/madhanraj-official/.config/doom/language.el",
+		"/home/madhanraj-official/.config/doom/packages.el",
+		"/home/madhanraj-official/Apps/capnproto-1.3.0/release.sh",
+		"/home/madhanraj-official/.config/doom/config.el",
+		"/home/madhanraj-official/.config/doom/custom.el",
+		"/home/madhanraj-official/index.ts",
+		"/etc/default/grub",
+		"/home/madhanraj-official/Videos/emacs/init.el",
+		"/home/madhanraj-official/.emacs.d/init.el",
+		"/home/madhanraj-official/.local/share/applications/alpine-firefox",
+		"/home/madhanraj-official/Downloads/sqlit/PKGBUILD",
+		"/home/madhanraj-official/Downloads/sqlit/.SRCINFO",
+		"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/entry-point.sh",
+		"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/entry-point-py.sh",
+		"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/entry-point-bun.sh",
+		"/home/madhanraj-official/canister-iso/out/Cinnamon/packages.x86_64",
+		"/home/madhanraj-official/.config/hypr/windowrules/default.conf",
+		"/home/madhanraj-official/.config/hypr/hyprland.conf",
+		"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/madhanraj/canister_iso_creater/src/prebuild/etc/passwd",
+		"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/madhanraj/canister_iso_creater/src/prebuild/etc/os-release",
+		"/home/madhanraj-official/.cache/yay/catppuccin-gtk-theme-mocha/PKGBUILD",
+		"/home/madhanraj-official/Downloads/ntws-latest-standalone-linux-x64.sh",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Linux/Linux Common Package Project/archcraft/profile/profiledef.sh",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Linux/Linux Common Package Project/archcraft/profile/mkarchcraftiso",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Linux/madhan/Desktop/terminal",
+		"/home/madhanraj-official/Apps/microshift.spec",
+		"/home/madhanraj-official/PycharmProjects/bulla/.env",
+		"/home/madhanraj-official/PycharmProjects/final/Dockerfile",
+		"/home/madhanraj-official/PycharmProjects/final/requirements.txt",
+		"/home/madhanraj-official/.cache/huggingface/hub/models--ggml-org--Qwen2.5-Coder-1.5B-Q8_0-GGUF/refs/main",
+		"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/requirements.txt",
+		"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/Dockerfile",
+		"/home/madhanraj-official/PycharmProjects/final/.env",
+		"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/root.A.cfg",
+		"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/root.B.cfg",
+		"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/usb.A.cfg",
+		"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/syslinux.cfg",
+		"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/default.cfg",
+		"/run/media/madhanraj-official/ROOT-A1/boot/efi/boot/grub.cfg",
+		"/run/media/madhanraj-official/ROOT-A/etc/default/grub",
+		"/run/media/madhanraj-official/ROOT-A/boot/syslinux/usb.A.cfg",
+		"/run/media/madhanraj-official/ROOT-A/boot/syslinux/syslinux.cfg",
+		"/run/media/madhanraj-official/ROOT-A/boot/syslinux/root.B.cfg",
+		"/run/media/madhanraj-official/ROOT-A/boot/syslinux/default.cfg",
+		"/run/media/madhanraj-official/ROOT-A/boot/syslinux/root.A.cfg",
+		"/run/media/madhanraj-official/ROOT-A/boot/efi/boot/grub.cfg",
+		"/run/media/madhanraj-official/ROOT-A1/etc/default/grub",
+		"/tmp/temp.sql",
+		"/home/madhanraj-official/.cache/pypoetry/virtualenvs/envs.toml",
+		"/home/madhanraj-official/Downloads/edhvedwedgvwfyf.vcf",
+		"/home/madhanraj-official/.config/hypr/general/autostart.conf",
+		"/home/madhanraj-official/Downloads/.zapzap_temp/WhatsApp Chat with Anisha Zoology.txt",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/bench/my-bench/sites/mysite.local/indexes/web_routes/MAIN_jm5etabajojsf43a.seg",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/EWall/cloud-moniter/pyproject.toml",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Microservice-Backend/express/app/devenv.nix",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Microservice-Backend/express/app/service/cart/cart-mutation/liquibase/sql/001_cart_mutation_master.sql",
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/EWall/flash3/pyproject.toml",
+		"/etc/power/scripts.d/laptop-mode",
+		"/home/madhanraj-official/.config/sublime-text/Packages/Default/Default (Linux).sublime-keymap",
+		"/home/madhanraj-official/.config/sublime-text/Packages/User/Default (Linux).sublime-keymap",
+		"/home/madhanraj-official/.config/sublime-text/Packages/Default/Preferences.sublime-settings",
+		"/home/madhanraj-official/.config/sublime-text/Packages/User/Preferences.sublime-settings",
+		"/home/madhanraj-official/.config/sublime-text/Packages/Theme - Default/Default.sublime-theme",
+		"/home/madhanraj-official/.config/sublime-text/Packages/User/Default.sublime-theme"
+	],
+	"folder_history":
+	[
+		"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Microservice-Backend/express/app"
+	],
+	"last_version": 4200,
+	"last_window_id": 8,
+	"log_indexing": false,
+	"next_update_check": 1791191518,
+	"settings":
+	{
+		"new_window_full_screen": false,
+		"new_window_height": 1038.0,
+		"new_window_maximized": true,
+		"new_window_position":
+		[
+			0.0,
+			27.0
+		],
+		"new_window_settings":
+		{
+			"auto_complete":
+			{
+				"selected_items":
+				[
+				]
+			},
+			"build_system_choices":
+			[
+			],
+			"build_varint": "",
+			"command_palette":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"console":
+			{
+				"height": 130.0,
+				"history":
+				[
+				]
+			},
+			"distraction_free":
+			{
+				"menu_visible": true,
+				"show_minimap": false,
+				"show_open_files": false,
+				"show_tabs": false,
+				"side_bar_visible": false,
+				"status_bar_visible": false
+			},
+			"file_history":
+			[
+				"/home/madhanraj-official/BANK.html",
+				"/home/madhanraj-official/.config/myvim/templates/java-main.tpl",
+				"/home/madhanraj-official/Documents/AnyDesk/chat/1149292647.txt",
+				"/home/madhanraj-official/.ssh/known_hosts",
+				"/home/madhanraj-official/Videos/nix/nixos/flake.nix",
+				"/home/madhanraj-official/canister_iso_creater/src/os/tilling.ts",
+				"/home/madhanraj-official/canister_iso_creater/src/os/desktop.ts",
+				"/home/madhanraj-official/.config/hypr/keybinds/Super.conf",
+				"/home/madhanraj-official/Videos/nix/nixos/home/madhanraj-official/config/terminal/kitty.nix",
+				"/home/madhanraj-official/Maruthu P Besant Technology.vcf.vcard",
+				"/home/madhanraj-official/Music/Lorien_v0.6.0_Linux/Lorien.pck",
+				"/home/madhanraj-official/Videos/vasanth-app/.env",
+				"/home/madhanraj-official/Documents/vasanth/.env",
+				"/home/madhanraj-official/Documents/vasanth-care-cross-sale-management-system (2)/lib/storage.ts",
+				"/home/madhanraj-official/Documents/vasanth-care-cross-sale-management-system (2)/lib/supabase.ts",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/mymacro/src/lib.rs",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/canister-jsonrpc-server/src/model/types.rs",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/canister-jsonrpc-server/src/model/mod.rs",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/canister-jsonrpc-server/src/model/rpc_status.rs",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/canister-jsonrpc-server/src/endpoint/rpc.rs",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/nixos/modules/ld.nix",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/csh",
+				"/home/madhanraj-official/.config/doom/init.el",
+				"/home/madhanraj-official/Music/init.el",
+				"/home/madhanraj-official/Music/language.el",
+				"/home/madhanraj-official/.config/doom/language.el",
+				"/home/madhanraj-official/.config/doom/packages.el",
+				"/home/madhanraj-official/Apps/capnproto-1.3.0/release.sh",
+				"/home/madhanraj-official/.config/doom/config.el",
+				"/home/madhanraj-official/.config/doom/custom.el",
+				"/home/madhanraj-official/index.ts",
+				"/etc/default/grub",
+				"/home/madhanraj-official/Videos/emacs/init.el",
+				"/home/madhanraj-official/.emacs.d/init.el",
+				"/home/madhanraj-official/.local/share/applications/alpine-firefox",
+				"/home/madhanraj-official/Downloads/sqlit/PKGBUILD",
+				"/home/madhanraj-official/Downloads/sqlit/.SRCINFO",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/entry-point.sh",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/entry-point-py.sh",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/entry-point-bun.sh",
+				"/home/madhanraj-official/canister-iso/out/Cinnamon/packages.x86_64",
+				"/home/madhanraj-official/.config/hypr/windowrules/default.conf",
+				"/home/madhanraj-official/.config/hypr/hyprland.conf",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/madhanraj/canister_iso_creater/src/prebuild/etc/passwd",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/madhanraj/canister_iso_creater/src/prebuild/etc/os-release",
+				"/home/madhanraj-official/.cache/yay/catppuccin-gtk-theme-mocha/PKGBUILD",
+				"/home/madhanraj-official/Downloads/ntws-latest-standalone-linux-x64.sh",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Linux/Linux Common Package Project/archcraft/profile/profiledef.sh",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Linux/Linux Common Package Project/archcraft/profile/mkarchcraftiso",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Linux/madhan/Desktop/terminal",
+				"/home/madhanraj-official/Apps/microshift.spec",
+				"/home/madhanraj-official/PycharmProjects/bulla/.env",
+				"/home/madhanraj-official/PycharmProjects/final/Dockerfile",
+				"/home/madhanraj-official/PycharmProjects/final/requirements.txt",
+				"/home/madhanraj-official/.cache/huggingface/hub/models--ggml-org--Qwen2.5-Coder-1.5B-Q8_0-GGUF/refs/main",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/requirements.txt",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/Dockerfile",
+				"/home/madhanraj-official/PycharmProjects/final/.env",
+				"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/root.A.cfg",
+				"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/root.B.cfg",
+				"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/usb.A.cfg",
+				"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/syslinux.cfg",
+				"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/default.cfg",
+				"/run/media/madhanraj-official/ROOT-A1/boot/efi/boot/grub.cfg",
+				"/run/media/madhanraj-official/ROOT-A/etc/default/grub",
+				"/run/media/madhanraj-official/ROOT-A/boot/syslinux/usb.A.cfg",
+				"/run/media/madhanraj-official/ROOT-A/boot/syslinux/syslinux.cfg",
+				"/run/media/madhanraj-official/ROOT-A/boot/syslinux/root.B.cfg",
+				"/run/media/madhanraj-official/ROOT-A/boot/syslinux/default.cfg",
+				"/run/media/madhanraj-official/ROOT-A/boot/syslinux/root.A.cfg",
+				"/run/media/madhanraj-official/ROOT-A/boot/efi/boot/grub.cfg",
+				"/run/media/madhanraj-official/ROOT-A1/etc/default/grub",
+				"/tmp/temp.sql",
+				"/home/madhanraj-official/.cache/pypoetry/virtualenvs/envs.toml",
+				"/home/madhanraj-official/Downloads/edhvedwedgvwfyf.vcf",
+				"/home/madhanraj-official/.config/hypr/general/autostart.conf",
+				"/home/madhanraj-official/Downloads/.zapzap_temp/WhatsApp Chat with Anisha Zoology.txt",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/bench/my-bench/sites/mysite.local/indexes/web_routes/MAIN_jm5etabajojsf43a.seg",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/EWall/cloud-moniter/pyproject.toml",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Microservice-Backend/express/app/devenv.nix",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Microservice-Backend/express/app/service/cart/cart-mutation/liquibase/sql/001_cart_mutation_master.sql",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/EWall/flash3/pyproject.toml",
+				"/etc/power/scripts.d/laptop-mode"
+			],
+			"find":
+			{
+				"height": 33.0
+			},
+			"find_in_files":
+			{
+				"height": 0.0,
+				"where_history":
+				[
+				]
+			},
+			"find_state":
+			{
+				"case_sensitive": false,
+				"find_history":
+				[
+				],
+				"highlight": true,
+				"in_selection": false,
+				"preserve_case": false,
+				"regex": false,
+				"replace_history":
+				[
+				],
+				"reverse": false,
+				"scrollbar_highlights": true,
+				"show_context": true,
+				"use_buffer2": true,
+				"use_gitignore": true,
+				"whole_word": false,
+				"wrap": true
+			},
+			"incremental_find":
+			{
+				"height": 33.0
+			},
+			"input":
+			{
+				"height": 0.0
+			},
+			"menu_visible": true,
+			"output.find_results":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"pinned_build_system": "",
+			"replace":
+			{
+				"height": 62.0
+			},
+			"save_all_on_build": true,
+			"select_file":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_project":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_symbol":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"show_minimap": false,
+			"show_open_files": false,
+			"show_tabs": true,
+			"side_bar_visible": true,
+			"side_bar_width": 332.0,
+			"status_bar_visible": true,
+			"template_settings":
+			{
+			}
+		},
+		"new_window_width": 1912.0
+	},
+	"windows":
+	[
+		{
+			"auto_complete":
+			{
+				"selected_items":
+				[
+				]
+			},
+			"buffers":
+			[
+				{
+					"file": "/home/madhanraj-official/BANK.html",
+					"settings":
+					{
+						"buffer_size": 17842,
+						"encoding": "UTF-8",
+						"line_ending": "Unix"
+					},
+					"undo_stack":
+					[
+						[
+							2,
+							1,
+							"",
+							null,
+							"AQAAAAAAAAAAAAAANTUAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8"
+						]
+					]
+				}
+			],
+			"build_system": "",
+			"build_system_choices":
+			[
+			],
+			"build_varint": "",
+			"command_palette":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"console":
+			{
+				"height": 130.0,
+				"history":
+				[
+				]
+			},
+			"distraction_free":
+			{
+				"menu_visible": true,
+				"show_minimap": false,
+				"show_open_files": false,
+				"show_tabs": false,
+				"side_bar_visible": false,
+				"status_bar_visible": false
+			},
+			"file_history":
+			[
+				"/home/madhanraj-official/.config/myvim/templates/java-main.tpl",
+				"/home/madhanraj-official/Documents/AnyDesk/chat/1149292647.txt",
+				"/home/madhanraj-official/.ssh/known_hosts",
+				"/home/madhanraj-official/Videos/nix/nixos/flake.nix",
+				"/home/madhanraj-official/canister_iso_creater/src/os/tilling.ts",
+				"/home/madhanraj-official/canister_iso_creater/src/os/desktop.ts",
+				"/home/madhanraj-official/.config/hypr/keybinds/Super.conf",
+				"/home/madhanraj-official/Videos/nix/nixos/home/madhanraj-official/config/terminal/kitty.nix",
+				"/home/madhanraj-official/Maruthu P Besant Technology.vcf.vcard",
+				"/home/madhanraj-official/Music/Lorien_v0.6.0_Linux/Lorien.pck",
+				"/home/madhanraj-official/Videos/vasanth-app/.env",
+				"/home/madhanraj-official/Documents/vasanth/.env",
+				"/home/madhanraj-official/Documents/vasanth-care-cross-sale-management-system (2)/lib/storage.ts",
+				"/home/madhanraj-official/Documents/vasanth-care-cross-sale-management-system (2)/lib/supabase.ts",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/mymacro/src/lib.rs",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/canister-jsonrpc-server/src/model/types.rs",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/canister-jsonrpc-server/src/model/mod.rs",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/canister-jsonrpc-server/src/model/rpc_status.rs",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/canister-labs/canister-jsonrpc-sdk/canister-jsonrpc-server/src/endpoint/rpc.rs",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/nixos/modules/ld.nix",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/csh",
+				"/home/madhanraj-official/.config/doom/init.el",
+				"/home/madhanraj-official/Music/init.el",
+				"/home/madhanraj-official/Music/language.el",
+				"/home/madhanraj-official/.config/doom/language.el",
+				"/home/madhanraj-official/.config/doom/packages.el",
+				"/home/madhanraj-official/Apps/capnproto-1.3.0/release.sh",
+				"/home/madhanraj-official/.config/doom/config.el",
+				"/home/madhanraj-official/.config/doom/custom.el",
+				"/home/madhanraj-official/index.ts",
+				"/etc/default/grub",
+				"/home/madhanraj-official/Videos/emacs/init.el",
+				"/home/madhanraj-official/.emacs.d/init.el",
+				"/home/madhanraj-official/.local/share/applications/alpine-firefox",
+				"/home/madhanraj-official/Downloads/sqlit/PKGBUILD",
+				"/home/madhanraj-official/Downloads/sqlit/.SRCINFO",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/entry-point.sh",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/entry-point-py.sh",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/entry-point-bun.sh",
+				"/home/madhanraj-official/canister-iso/out/Cinnamon/packages.x86_64",
+				"/home/madhanraj-official/.config/hypr/windowrules/default.conf",
+				"/home/madhanraj-official/.config/hypr/hyprland.conf",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/madhanraj/canister_iso_creater/src/prebuild/etc/passwd",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/madhanraj/canister_iso_creater/src/prebuild/etc/os-release",
+				"/home/madhanraj-official/.cache/yay/catppuccin-gtk-theme-mocha/PKGBUILD",
+				"/home/madhanraj-official/Downloads/ntws-latest-standalone-linux-x64.sh",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Linux/Linux Common Package Project/archcraft/profile/profiledef.sh",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Linux/Linux Common Package Project/archcraft/profile/mkarchcraftiso",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Linux/madhan/Desktop/terminal",
+				"/home/madhanraj-official/Apps/microshift.spec",
+				"/home/madhanraj-official/PycharmProjects/bulla/.env",
+				"/home/madhanraj-official/PycharmProjects/final/Dockerfile",
+				"/home/madhanraj-official/PycharmProjects/final/requirements.txt",
+				"/home/madhanraj-official/.cache/huggingface/hub/models--ggml-org--Qwen2.5-Coder-1.5B-Q8_0-GGUF/refs/main",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/requirements.txt",
+				"/run/media/madhanraj-official/98201132-69d7-445d-9de8-f1d470d1ea12/final/Dockerfile",
+				"/home/madhanraj-official/PycharmProjects/final/.env",
+				"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/root.A.cfg",
+				"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/root.B.cfg",
+				"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/usb.A.cfg",
+				"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/syslinux.cfg",
+				"/run/media/madhanraj-official/ROOT-A1/boot/syslinux/default.cfg",
+				"/run/media/madhanraj-official/ROOT-A1/boot/efi/boot/grub.cfg",
+				"/run/media/madhanraj-official/ROOT-A/etc/default/grub",
+				"/run/media/madhanraj-official/ROOT-A/boot/syslinux/usb.A.cfg",
+				"/run/media/madhanraj-official/ROOT-A/boot/syslinux/syslinux.cfg",
+				"/run/media/madhanraj-official/ROOT-A/boot/syslinux/root.B.cfg",
+				"/run/media/madhanraj-official/ROOT-A/boot/syslinux/default.cfg",
+				"/run/media/madhanraj-official/ROOT-A/boot/syslinux/root.A.cfg",
+				"/run/media/madhanraj-official/ROOT-A/boot/efi/boot/grub.cfg",
+				"/run/media/madhanraj-official/ROOT-A1/etc/default/grub",
+				"/tmp/temp.sql",
+				"/home/madhanraj-official/.cache/pypoetry/virtualenvs/envs.toml",
+				"/home/madhanraj-official/Downloads/edhvedwedgvwfyf.vcf",
+				"/home/madhanraj-official/.config/hypr/general/autostart.conf",
+				"/home/madhanraj-official/Downloads/.zapzap_temp/WhatsApp Chat with Anisha Zoology.txt",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/bench/my-bench/sites/mysite.local/indexes/web_routes/MAIN_jm5etabajojsf43a.seg",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/EWall/cloud-moniter/pyproject.toml",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Microservice-Backend/express/app/devenv.nix",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/Microservice-Backend/express/app/service/cart/cart-mutation/liquibase/sql/001_cart_mutation_master.sql",
+				"/run/media/madhanraj-official/c11bb852-5488-419e-81b9-5df5b322aca2/EWall/flash3/pyproject.toml",
+				"/etc/power/scripts.d/laptop-mode"
+			],
+			"find":
+			{
+				"height": 33.0
+			},
+			"find_in_files":
+			{
+				"height": 0.0,
+				"where_history":
+				[
+				]
+			},
+			"find_state":
+			{
+				"case_sensitive": false,
+				"find_history":
+				[
+				],
+				"highlight": true,
+				"in_selection": false,
+				"preserve_case": false,
+				"regex": false,
+				"replace_history":
+				[
+				],
+				"reverse": false,
+				"scrollbar_highlights": true,
+				"show_context": true,
+				"use_buffer2": true,
+				"use_gitignore": true,
+				"whole_word": false,
+				"wrap": true
+			},
+			"groups":
+			[
+				{
+					"sheets":
+					[
+						{
+							"buffer": 0,
+							"file": "/home/madhanraj-official/BANK.html",
+							"selected": true,
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 17842,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										17492,
+										12494
+									]
+								],
+								"settings":
+								{
+									"syntax": "Packages/HTML/HTML.sublime-syntax",
+									"tab_size": 2,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 7955.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 0,
+							"stack_multiselect": false,
+							"type": "text"
+						}
+					]
+				}
+			],
+			"incremental_find":
+			{
+				"height": 33.0
+			},
+			"input":
+			{
+				"height": 0.0
+			},
+			"layout":
+			{
+				"cells":
+				[
+					[
+						0,
+						0,
+						1,
+						1
+					]
+				],
+				"cols":
+				[
+					0.0,
+					1.0
+				],
+				"rows":
+				[
+					0.0,
+					1.0
+				]
+			},
+			"menu_visible": true,
+			"output.find_results":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"pinned_build_system": "",
+			"position": "0,1,0,0,0,0,0,1912,1038,1920,1080,0",
+			"project": "",
+			"replace":
+			{
+				"height": 62.0
+			},
+			"save_all_on_build": true,
+			"select_file":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_project":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_symbol":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"selected_group": 0,
+			"settings":
+			{
+			},
+			"show_minimap": false,
+			"show_open_files": false,
+			"show_tabs": true,
+			"side_bar_visible": true,
+			"side_bar_width": 332.0,
+			"status_bar_visible": true,
+			"template_settings":
+			{
+			},
+			"window_id": 8,
+			"workspace_name": ""
+		}
+	],
+	"workspaces":
+	{
+		"recent_workspaces":
+		[
+		]
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"modules-left": [
+		"custom/omarchy",
+		"custom/power_mode",
+		"hyprland/workspaces",
+		"hyprland/window",
+		"custom/cava"
+	],
+	"modules-center": ["clock", "custom/updatespacman", "custom/update"],
+	"modules-right": [
+		"group/tray-expander",
+		"mpris",
+		"custom/netspeed",
+		"network",
+		"memory",
+		"pulseaudio",
+		"battery"
+	]
+}

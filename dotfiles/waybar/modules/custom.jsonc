@@ -1,0 +1,55 @@
+{
+	"custom/omarchy": {
+		"format": "❄️",
+		"on-click": "~/.config/hypr/scripts/app-lancher.sh",
+		"tooltip-format": "Madhanraj-Official"
+	},
+	"custom/update": {
+		"format": "<span weight='bold' >\ue900</span>",
+		"exec": "omarchy-update-available",
+		"on-click": "omarchy-launch-floating-terminal-with-presentation omarchy-update",
+		"tooltip-format": "Omarchy update available",
+		"interval": 600
+	},
+	"custom/power_mode": {
+		"format": "{}",
+		"exec": "~/.config/waybar/power_mood.sh",
+		"interval": 2,
+		"on-click": "power_mood_toggle",
+		"tooltip": false
+	},
+	"custom/updatespacman": {
+		"format": "{} {icon}",
+		"return-type": "json",
+		"format-icons": {
+			"has-updates": "󱍷",
+			"updated": "󰂪"
+		},
+		"exec-if": "which waybar-module-pacman-updates",
+		"exec": "waybar-module-pacman-updates --interval-seconds 5 --network-interval-seconds 300",
+		"on-click": "kitty sudo pacman -Syu",
+		"tooltip-format": "{} package updates available"
+	},
+	"custom/cava": {
+		"format": "{}",
+		"exec": "~/.config/waybar/cava.sh"
+	},
+	"custom/calendar": {
+		"format": " 󰃭 ",
+		"on-click": "lvsk-calendar-launcher",
+		"tooltip-format": "Click to open calendar"
+	},
+	"custom/netspeed": {
+		"exec": "~/.config/waybar/net_speed.sh",
+		"interval": 1,
+		"format": "{}",
+		"tooltip-format": "Network Speed\nClick to open network manager",
+		"on-click": "ghostty --class=Impala -e impala"
+	},
+	"custom/gpu": {
+		"exec": "~/.config/waybar/waybar-gpu.sh",
+		"interval": 5,
+		"return-type": "json",
+		"tooltip": true
+	}
+}

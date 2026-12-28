@@ -1,0 +1,17 @@
+; ---------------------------------------------------------
+; File        : {{*file_name*}}
+; Author      : {{*author*}}
+; Email       : {{*email*}}
+; Date        : {{*date*}}
+; Description : ASSEMBLY COMMAND Template
+; ---------------------------------------------------------
+
+section .data
+
+section .text
+    global _start
+
+msg db 'Hello', 0xa
+
+// {{*cursor*}}
+{{*end*}}

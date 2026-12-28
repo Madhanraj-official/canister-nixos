@@ -1,0 +1,342 @@
+binds {
+    // ============================================================
+    // AUDIO
+    // ============================================================
+
+    XF86AudioRaiseVolume allow-when-locked=true {
+        spawn "pactl" "set-sink-volume" "@DEFAULT_SINK@" "+5%"
+    }
+
+    XF86AudioLowerVolume allow-when-locked=true {
+        spawn "pactl" "set-sink-volume" "@DEFAULT_SINK@" "-5%"
+    }
+
+    XF86AudioMute allow-when-locked=true {
+        spawn "pactl" "set-sink-mute" "@DEFAULT_SINK@" "toggle"
+    }
+
+    XF86AudioPlay {
+        spawn "playerctl" "play-pause"
+    }
+
+    XF86AudioStop {
+        spawn "playerctl" "stop"
+    }
+
+    XF86AudioNext {
+        spawn "playerctl" "next"
+    }
+
+    XF86AudioPrev {
+        spawn "playerctl" "previous"
+    }
+
+    XF86AudioMedia {
+        spawn-sh 'xdg-open "$(find . -maxdepth 1 -type f | grep -E "\\.(mp4|mp3|mkv|avi|wav|flac)$" | shuf -n 1)"'
+    }
+
+    XF86AudioMicMute {
+        spawn "pactl" "set-source-mute" "@DEFAULT_SOURCE@" "toggle"
+    }
+
+    XF86AudioPause {
+        spawn "playerctl" "pause"
+    }
+
+    XF86AudioRewind {
+        spawn "playerctl" "position" "-10"
+    }
+
+    XF86AudioForward {
+        spawn "playerctl" "position" "+10"
+    }
+
+
+    // ============================================================
+    // SCREEN BRIGHTNESS
+    // ============================================================
+
+    XF86MonBrightnessUp {
+        spawn "brightnessctl" "set" "+10%"
+    }
+
+    XF86MonBrightnessDown {
+        spawn "brightnessctl" "set" "10%-"
+    }
+
+
+    // ============================================================
+    // KEYBOARD BRIGHTNESS
+    // ============================================================
+
+    XF86KbdBrightnessUp {
+        spawn "kbdlight" "up"
+    }
+
+    XF86KbdBrightnessDown {
+        spawn "kbdlight" "down"
+    }
+
+    XF86KbdBrightnessToggle {
+        spawn "kbdlight" "toggle"
+    }
+
+
+    // ============================================================
+    // UTILITY
+    // ============================================================
+
+    XF86ScreenSaver {
+        spawn "xidlehook-client" "--trigger"
+    }
+
+    XF86Lock {
+        spawn "swaylock"
+    }
+
+    XF86PowerOff {
+        spawn-sh 'echo "hai"'
+        // spawn "systemctl" "poweroff"
+    }
+
+    XF86Sleep {
+        spawn "systemctl" "suspend"
+    }
+
+    XF86Suspend {
+        spawn "systemctl" "suspend"
+    }
+
+    XF86Hibernate {
+        spawn "systemctl" "hibernate"
+    }
+
+    XF86WakeUp {
+        spawn "systemctl" "resume"
+    }
+
+    XF86Eject {
+        spawn "eject"
+    }
+
+
+    // ============================================================
+    // SCREENSHOT
+    // ============================================================
+
+    Print {
+        spawn-sh 'grim -g "$(slurp)"'
+    }
+
+    XF86PrintScreen {
+        spawn "grim" "~/Pictures/screenshot.png"
+    }
+
+
+    // ============================================================
+    // CALCULATOR
+    // ============================================================
+
+    XF86Calculator {
+        spawn "qalculate-qt"
+    }
+
+
+    // ============================================================
+    // APPLICATION LAUNCH
+    // ============================================================
+
+    XF86LaunchA {
+        spawn "application-a"
+    }
+
+    XF86LaunchB {
+        spawn "application-b"
+    }
+
+
+    // ============================================================
+    // INTERNET / FILES
+    // ============================================================
+
+    XF86Mail {
+        spawn "xdg-open" "mailto:"
+    }
+
+    XF86WWW {
+        spawn "xdg-open" "http://"
+    }
+
+    XF86Search {
+        spawn "xdg-open" "https://www.google.com/search?q="
+    }
+
+    XF86HomePage {
+        spawn "xdg-open" "~/"
+    }
+
+    XF86MyComputer {
+        spawn "xdg-open" "computer:///"
+    }
+
+    XF86Favorites {
+        spawn "xdg-open" "favorite://"
+    }
+
+    XF86Explorer {
+        spawn "xdg-open" "explorer://"
+    }
+
+
+    // ============================================================
+    // TOUCHPAD
+    // ============================================================
+
+    XF86TouchpadToggle {
+        spawn "xinput" "--disable"
+    }
+
+    XF86TouchpadOn {
+        spawn "xinput" "--enable"
+    }
+
+    XF86TouchpadOff {
+        spawn "xinput" "--disable"
+    }
+
+
+    // ============================================================
+    // DISPLAY
+    // ============================================================
+
+    XF86Display {
+        spawn "wlr-randr"
+    }
+
+
+    // ============================================================
+    // CUSTOM LAUNCH 1-5
+    // ============================================================
+
+    XF86Launch1 {
+        spawn "custom-app-1"
+    }
+
+    XF86Launch2 {
+        spawn "custom-app-2"
+    }
+
+    XF86Launch3 {
+        spawn "custom-app-3"
+    }
+
+    XF86Launch4 {
+        spawn "custom-app-4"
+    }
+
+    XF86Launch5 {
+        spawn "custom-app-5"
+    }
+
+
+    // ============================================================
+    // SPECIAL BUTTONS
+    // ============================================================
+
+    XF86Messenger {
+        spawn "xdg-open" "messenger://"
+    }
+
+    XF86Shop {
+        spawn "xdg-open" "https://www.example.com/shop"
+    }
+
+    XF86Finance {
+        spawn "xdg-open" "https://www.example.com/finance"
+    }
+
+    XF86Game {
+        spawn "xdg-open" "game://"
+    }
+
+
+    // ============================================================
+    // WINDOW ROTATION
+    // ============================================================
+
+    XF86RotateWindows {
+        spawn-sh "hyprctl dispatch rotate_workspace"
+    }
+
+    XF86RotationLockToggle {
+        spawn-sh "hyprctl dispatch toggle_rotation"
+    }
+
+
+    // ============================================================
+    // SYSTEM INFORMATION
+    // ============================================================
+
+    XF86Info {
+        spawn "gnome-system-monitor"
+    }
+
+    XF86Tools {
+        spawn "gnome-system-monitor"
+    }
+
+
+    // ============================================================
+    // CUSTOM LAUNCH 7-9
+    // ============================================================
+
+    XF86Launch7 {
+        spawn "custom-app-7"
+    }
+
+    XF86Launch8 {
+        spawn "custom-app-8"
+    }
+
+    XF86Launch9 {
+        spawn "custom-app-9"
+    }
+
+
+    // ============================================================
+    // CUSTOM LAUNCH C-H
+    // ============================================================
+
+    XF86LaunchC {
+        spawn "custom-app-c"
+    }
+
+    XF86LaunchD {
+        spawn "custom-app-d"
+    }
+
+    XF86LaunchE {
+        spawn "custom-app-e"
+    }
+
+    XF86LaunchF {
+        spawn "custom-app-f"
+    }
+
+    XF86LaunchG {
+        spawn "custom-app-g"
+    }
+
+    XF86LaunchH {
+        spawn "custom-app-h"
+    }
+
+
+    // ============================================================
+    // FLIGHT MODE
+    // ============================================================
+
+    XF86WLAN {
+        spawn "nmcli" "radio" "all" "off"
+    }
+}

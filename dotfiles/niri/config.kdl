@@ -1,0 +1,11 @@
+include "noctalia.kdl"
+include "general/autostart.kdl"
+include "general/layout.kdl"
+
+include "input/keyboard.kdl"
+include "input/mouse.kdl"
+include "input/touchpad.kdl"
+
+include "keybinds/super.kdl"
+include "keybinds/arrow.kdl"
+include "keybinds/special_keys.kdl"

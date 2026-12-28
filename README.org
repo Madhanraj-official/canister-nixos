@@ -1,0 +1,256 @@
+#+TITLE: Canister — Modular NixOS, nix-darwin & Nix-BSD Flake
+#+DESCRIPTION: Modular multi-host Nix configuration built on flake-parts and Home Manager.
+#+AUTHOR: madhanraj-official
+#+OPTIONS: toc:4 num:t
+
+* Overview
+
+*Canister* (~description = "canister nixos flake with modular flake-parts";~) is a comprehensive, multi-platform infrastructure-as-code and desktop configuration repository built on [[https://nixos.org/][Nix]], [[https://flake.parts/][flake-parts]], and [[https://github.com/nix-community/home-manager][Home Manager]]. It unifies desktops, laptops, homelab clusters, NAS appliances, and servers under a deterministic, declarative architecture.
+
+** Core Design Principles
+- **Modular Flake-Parts Composition:** Uses ~modules/parts.nix~ to automatically aggregate, expose, and wire system modules, Home Manager realms, custom packages, and overlays without monolithic ~flake.nix~ boilerplate.
+- **Cross-Platform Sub-Flakes:** Isolates platform-specific inputs and evaluation logic inside ~flakes/{nixos,nix-darwin,nix-bsd}/~ while sharing common shell, environment, and user-space abstractions.
+- **Strict File & Module Taxonomy:**
+  - ~*-system.nix~: System-level NixOS / OS configuration modules (kernels, bootloaders, hardware drivers, systemd services, security policies, homelab stacks).
+  - ~*-realm.nix~: User-space Home Manager modules (Wayland compositors, GUI suites, media production, office tools, shell environments, theming).
+  - ~_data/~ & ~_common/~: Pure data sets, environment variable definitions, XDG paths, aliases, and functions shared across modules.
+  - ~_*.nix~: Internal helper or sub-component files imported by a parent module (e.g., ~_fish-aliases.nix~, ~_cyberpunk-grub-theme.nix~).
+- **Multi-Shell Parity:** Maintains feature parity (aliases, functions, packages, keybindings) across six shells: *Bash*, *Zsh*, *Fish*, *Nushell*, *Xonsh*, and *POSIX sh*.
+
+---
+
+* Repository Layout
+
+#+begin_src text
+.
+├── flake.nix                  # Root flake entrypoint ("canister nixos flake with modular flake-parts")
+├── flake.lock                 # Pinned upstream inputs (nixpkgs, home-manager, flake-parts, etc.)
+├── flakes/                    # Platform-specific sub-flakes
+│   ├── nixos/                 # NixOS target flake + lockfile
+│   ├── nix-darwin/            # macOS (nix-darwin) target flake
+│   └── nix-bsd/               # FreeBSD / Nix-BSD target flake
+├── systems/                   # Host entrypoints grouped by architecture and operational role
+│   └── x86_64-linux/
+│       ├── desktop/canister/  # Primary workstation
+│       ├── laptop/veyronix/   # Portable laptop
+│       ├── homelab/nexorium/  # Self-hosted homelab node
+│       ├── nas/oblivion/      # Storage & backup NAS appliance
+│       └── server/krythos/    # Infrastructure & public-facing server
+├── profiles/                  # Hardware detection & machine-specific hardware profiles
+│   ├── asus-tuf-a16.nix
+│   ├── krythos.nix
+│   ├── oblivion.nix
+│   ├── lenove-v15-g4-amn/     # hardware-configuration.nix + machine profile
+│   └── nexorium/              # hardware-configuration.nix + machine profile
+├── homes/                     # User-specific Home Manager entrypoints
+│   └── madhanraj-official@veyronix/default.nix
+├── modules/                   # Core modular library (230+ modules across 22 domains)
+│   ├── parts.nix              # Central flake-parts module loader & exporter
+│   └── *-modules/             # Domain-grouped system and home-manager modules
+├── environment/               # Global environment variables, PATH, XDG, and runtime toolchains
+│   ├── environment-base-system.nix
+│   └── _data/                 # 28 modular environment files (android, rust, go, wayland, xdg, etc.)
+├── shells/                    # Cross-shell configuration framework
+│   ├── _common/               # Shared aliases, functions, packages, and zsh keybindings
+│   └── {bash,fish,nushell,sh,xonsh,zsh}/
+├── packages/                  # Custom Nix package derivations
+│   ├── grub-theme/_cyberpunk-grub-theme.nix
+│   └── snap/{_snap.nix,snap.nix}
+├── overlays/                  # Custom nixpkgs overlays
+└── dotfiles/                  # Raw unmanaged/out-of-store dotfiles symlinked via Home Manager
+#+end_src
+
+---
+
+* Managed Fleet & Profiles
+
+Each target composes hardware profiles from ~profiles/~ with tailored system modules and user realms.
+
+| Target / Host | Category | Profile / Entrypoint | Intended Workload & Stack |
+| :--- | :--- | :--- | :--- |
+| *lenovo-v14-g4-amn* | Laptop | ~profiles/lenove-v15-g4-amn/~ | Portable laptop configuration (~sudo nixos-rebuild switch --flake .#lenovo-v14-g4-amn~) |
+| *asus-tuf-a16* | Laptop | ~profiles/asus-tuf-a16.nix~ | ASUS TUF A16 laptop configuration (~sudo nixos-rebuild switch --flake .#asus-tuf-a16~) |
+| *canister* | Desktop | ~systems/x86_64-linux/desktop/canister/~ | Primary desktop environment & development workstation |
+| *veyronix* | Laptop | ~systems/x86_64-linux/laptop/veyronix/~ | Mobile workstation, user ~madhanraj-official@veyronix~ |
+| *nexorium* | Homelab | ~systems/x86_64-linux/homelab/nexorium/~ | Self-hosted services, media stack, and home automation |
+| *oblivion* | NAS | ~systems/x86_64-linux/nas/oblivion/~ | Network-attached storage, backups, and resilience |
+| *krythos* | Server | ~systems/x86_64-linux/server/krythos/~ | Remote infrastructure, web/mail hosting, and monitoring |
+
+---
+
+* Comprehensive Module Reference
+
+** 1. Core, Base & Nix Foundations
+- *~modules/parts.nix~*: Top-level ~flake-parts~ integration wiring all module trees into flake outputs.
+- *~modules/base-modules/~*:
+  - ~state-base-system.nix~: ~system.stateVersion~ and persistent state management.
+  - ~systemd-base-system.nix~: Core systemd unit tuning, journald limits, and service defaults.
+- *~modules/core-modules/~*:
+  - ~branding-core-system.nix~: Custom OS branding, MOTD, and issue banners.
+  - ~locale-core-system.nix~: Timezone, i18n, keyboard layouts, and console font settings.
+- *~modules/nix-modules/~*:
+  - ~nix-daemon-nix-system.nix~: Binary caches (substituters), trusted users, auto-optimise-store, and experimental features.
+  - ~nix-gc-nix-system.nix~: Automated garbage collection schedules and store retention policies.
+  - ~nix-iso-build-system.nix~: Custom live ISO image generation support.
+  - ~nix-overlays-system.nix~ & ~nixpkgs-nix-system.nix~: Unfree package allowances, overlays application, and nixpkgs configuration.
+
+** 2. Boot & Kernel Architecture
+- *~modules/boot-modules/~*:
+  - ~systemd-boot-boot-system.nix~ & ~grub-boot-system.nix~: Standard UEFI/BIOS bootloaders (integrates custom Cyberpunk GRUB theme).
+  - ~lanzaboote-boot-system.nix~: UEFI Secure Boot signing and verification via Lanzaboote.
+  - ~plymouth-boot-system.nix~: Graphical boot splash screen.
+  - ~uboot-boot-system.nix~ & ~tmp-boot-system.nix~: Embedded/ARM U-Boot support and ~/tmp~ tmpfs mounting.
+- *~modules/kernal-modules/~*:
+  - Role-specific kernel selections and sysctl tuning: ~base~, ~lts~, ~dev~, ~game~ (low-latency/Zen/CachyOS), ~hardening~ (security-focused sysctls), ~homelab~, ~nas~, ~server~, and ~bsd~.
+
+** 3. Hardware Enablement (~modules/hardware-modules/~)
+- *Architecture (~arch-modules/~)*: ~amd~, ~intel~, ~apple-silicon~, ~raspberry-pi~, ~milk-v~ (RISC-V).
+- *CPU & Power (~cpu-modules/~, ~power-modules/~)*: Microcode updates, CPU frequency governors, Spectre/Meltdown mitigations, power profiles, battery care, lid-suspend behavior, thermald/cooling, and UPS daemon integration.
+- *Graphics (~gpu-modules/~)*: ~nvidia~ (proprietary/open drivers & PRIME), ~readon~ (AMD ROCm/Mesa), ~arc~ (Intel Arc), and ~headless~ (server/no-GPU).
+- *Biometrics & Firmware (~biometrics-modules/~, ~firmware-modules/~)*: Fingerprint (~fprintd~), FaceID (~howdy~), ~fwupd~ firmware updates, and TPM2 support.
+- *Peripherals, Input & Memory*: Bluetooth, ZRAM swap compression, storage filesystems/TRIM, Ethernet, Wi-Fi, cellular modems, Wake-on-LAN, printers/scanners, serial/USB/webcams, gamepads, mechanical keyboard lighting, drawing tablets, and touchpads.
+- *Platform Quirks (~platforms-modules/~)*: Board-specific fixes for ~asus-tuf-a16~, ~asus-tuf~, ~lenovo~, ~krythos~, ~nexorium~, ~oblivion~, and ~nas~.
+
+** 4. Networking & Security
+- *~modules/networking-modules/~*:
+  - ~networkmanager-networking-system.nix~ & ~dns-networking-system.nix~: NetworkManager, systemd-resolved, and custom DNS resolvers.
+  - ~tailscale-networking-system.nix~ & ~wireguard-networking-system.nix~: Mesh VPN (Tailscale/Headscale) and point-to-point WireGuard tunnels.
+- *~modules/security-modules/~*:
+  - Mandatory Access Control & Auditing: ~apparmor-security-system.nix~, ~auditd-security-system.nix~.
+  - Perimeter & Auth: ~firewall-security-system.nix~, ~fail2ban-security-system.nix~, ~polkit-security-system.nix~, ~sudo-security-system.nix~, and ~security-tools-security-system.nix~.
+
+** 5. Desktop Environments, Compositors & Styling
+- *Login Managers (~desktop-modules/login-manager-modules/~)*: ~greetd~, ~sddm~, ~ly~, and ~dux-greeter~.
+- *Window Managers & DEs (~desktop-modules/window-manager-modules/~)*:
+  - Wayland Compositors: *Hyprland*, *Niri* (scrollable-tiling), *Sway*, plus shared Wayland plumbing (~common-window-manager-system.nix~).
+  - Full Desktops: *GNOME* and *KDE Plasma*.
+- *System Styling (~style-modules/~)*: System-wide Nerd Fonts, icon packs, cursor themes, and GTK/Qt theming.
+
+** 6. Development Ecosystems (~modules/dev-modules/~ & ~environment/~)
+- *70+ Programming Language Modules (~programming-language-modules/~)*:
+  - *Systems & Low-Level*: C/C++, Rust, Zig, Odin, D, Nim, Ada, Assembly, Vala.
+  - *Functional & Proof Assistants*: Haskell, OCaml, Elixir, Erlang, Gleam, Clojure, F#, Scala, Elm, PureScript, Racket, Agda, Coq, Lean.
+  - *Web, Scripting & Data*: JavaScript/TypeScript, Python, Go, Ruby, PHP, Lua, Luau, Perl, Julia, R, Java, Kotlin, C#, Swift, Dart, Crystal, Cobol, Fortran.
+  - *Markup, Config & DSLs*: Nix, Bash, Fish, Nushell, PowerShell, HTML/CSS, Tailwind, Astro, Svelte, Vue, HTMX, GraphQL, SQL, Protobuf, Cap'n Proto, Terraform, Ansible, Bazel, KCL, Rego, Solidity, Slint, LaTeX, Markdown, YAML, TOML, JSON, Jinja, Vimscript, Hyprland, WASM.
+- *Developer Tooling (~tools-modules/~)*: Android SDK/ADB, build systems (CMake/Ninja/Make), container tools, DB clients, debuggers (GDB/LLDB), GPU compute tools, Kubernetes (~kubectl~, ~k9s~, ~helm~), provisioning, linters/formatters, and VCS tools.
+- *Global Environment (~environment/_data/~)*: 28 modular files configuring ~XDG_*~ directories, ~PATH~ entries, Wayland session variables, shell history, and language-specific ~HOME~ paths (keeping ~$HOME~ clean).
+
+** 7. CLI & TUI Suites
+- *CLI Modules (~modules/cli-modules/~)*: API testing (~curl~, ~httpie~, ~xh~), cloud CLIs (~awscli~, ~gcloud~), database CLIs, DevOps, networking diagnostics, security auditing, system utilities (~bat~, ~eza~, ~ripgrep~, ~fd~, ~fzf~, ~zoxide~), and VCS (~git~, ~gh~, ~jj~).
+- *TUI Modules (~modules/tui-modules/~)*: Terminal editors (Neovim/Helix), Git TUIs (~lazygit~, ~gitui~), file managers (~yazi~, ~ranger~, ~lf~), database TUIs, API/web TUIs, media TUIs, networking/security TUIs, and system monitors (~btop~, ~bottom~).
+
+** 8. Homelab, Services & Virtualisation
+- *Homelab Self-Hosted Stack (~modules/homelab-modules/~)*:
+  - *Media & Photos*: ~jellyfin~, ~navidrome~ (music), ~immich~ (photos/videos).
+  - *Productivity & Knowledge*: ~paperless-ngx~ (document OCR), ~memos~ (notes), ~actual-budget~ (personal finance), ~homepage~ (dashboard).
+  - *Infrastructure & Security*: ~caddy~ (reverse proxy + automatic TLS), ~adguard~ (DNS sinkhole), ~vaultwarden~ (Bitwarden server), ~headscale~ (self-hosted Tailscale control server), ~gitea~ (Git forge), ~syncthing~ (P2P file sync), ~aria2~ (download daemon).
+  - *IoT & Observability*: ~home-assistant~, ~beszel-hub~ & ~beszel-agent~ (lightweight server metrics), ~nixda-stack~, and ~resilience-homelab-system.nix~ (automated backups/recovery).
+- *System & Server Services (~modules/service-modules/~)*:
+  - *Base*: PipeWire audio, desktop portals, networking, power-profiles-daemon, session management.
+  - *Containers*: Rootless/system *Podman* and *Docker*.
+  - *Monitoring*: *Prometheus*, *Grafana*, *Loki*, and *Uptime Kuma*.
+  - *Servers*: *Nextcloud*, *Plex*, *Mail server*, *Website server*, *Gitea*, and *Fail2ban*.
+- *Virtualisation (~modules/virtualisation-modules/~)*: *QEMU/KVM*, *libvirt* (virt-manager), *Incus* (system containers & VMs), and *Waydroid* (Android runtime on Wayland).
+
+** 9. Users & Home Manager Realms (~modules/user-modules/~ & ~modules/home-modules/~)
+- *Users & Access Profiles*: Declarative user definitions for ~madhanraj-official~, ~gustrue-official~, ~celestial~, ~fefet~, ~odin~, ~sysadmin~, ~root~, and ~base~ user defaults, paired with ~admin-profile-realm.nix~ and ~root-profile-realm.nix~.
+- *Home Manager Realms (~modules/home-modules/*-realm.nix~)*:
+  - *Desktop & Shell Configs (~config-modules/~)*: *Hyprland* user config, *Caelestia Shell*, *Dux Shell*, *Emacs* configuration, rootless *Podman* config, and ~myconfig-app-realm.nix~.
+  - *Applications (~app-modules/~ & ~dev-apps-modules/~)*: Browsers, terminals, Flatpak integration, Tree-sitter grammars, local sharing (LocalSend), Fediverse clients, trading apps, education apps, AI tools, Bun, JetBrains IDEs, Eclipse, and GUI dev tools.
+  - *Creative & Media Production (~media-modules/~)*: DAWs, audio editors/effects, Blender 3D creation, 3D printing slicers, CAD modeling, photogrammetry/mesh tools, RAW photography, image editors/upscalers/metadata tools, SVG vector graphics, video editors/transcoders, screen recording, and screenshot capture.
+  - *Office & Communication (~office-modules/~)*: Office suites, lightweight office tools, PDF editors, document viewers, diagramming tools, desktop publishing, note-taking, project management, Proton suite, email, messaging, and team communication.
+  - *Aesthetics (~styles-modules/~)*: User fonts, GTK/Qt/cursor themes, and ~wayvibes~ mechanical keyboard sound daemon.
+
+---
+
+* Cross-Shell Framework (~shells/~)
+
+All interactive shells source shared definitions from ~shells/_common/~ so aliases, helper functions, and CLI packages behave identically regardless of the active shell:
+
+- *~shells/_common/~*:
+  - ~aliases.nix~: Universal command shortcuts.
+  - ~functions.nix~: Portable shell helper functions.
+  - ~packages.nix~: Core interactive shell utilities.
+  - ~zsh-keybind.nix~: Vi/Emacs line-editing keybindings for Zsh.
+- *Shell Realms*:
+  - ~bash/bash-shell-realm.nix~
+  - ~zsh/zsh-shell-realm.nix~
+  - ~fish/fish-shell-realm.nix~ (+ ~_fish-aliases.nix~, ~_fish-functions.nix~)
+  - ~nushell/nushell-shell-realm.nix~ (+ ~_nu-aliases.nix~, ~_nu-functions.nix~)
+  - ~xonsh/xonsh-shell-realm.nix~ (+ ~_xonsh-aliases.nix~, ~_xonsh-functions.nix~)
+  - ~sh/sh-shell-realm.nix~
+
+---
+
+* Getting Started & Common Operations
+
+** 1. Initial Installation / Host Switch
+Clone the repository and switch to a target configuration from the repository root:
+
+#+begin_src bash
+git clone <your-repo-url> ~/canister
+cd ~/canister
+
+# System configurations
+sudo nixos-rebuild switch --flake .#lenovo-v14-g4-amn
+sudo nixos-rebuild switch --flake .#asus-tuf-a16
+
+#+end_src
+
+** 2. Dry-Build, Validation & Rollbacks
+#+begin_src bash
+# Evaluate and check all flake outputs (NixOS configurations, packages, devShells)
+nix flake check --all-systems
+
+# Build without activating or modifying the bootloader
+nixos-rebuild build --flake .#lenovo-v14-g4-amn
+nixos-rebuild build --flake .#asus-tuf-a16
+
+# Activate until next reboot (safe testing for kernel/display changes)
+sudo nixos-rebuild test --flake .#asus-tuf-a16
+
+# Roll back to the previous generation if something breaks
+sudo nixos-rebuild switch --rollback
+#+end_src
+
+** 3. Standalone Home Manager Deployment
+For user-level updates without a full system rebuild (or on non-NixOS hosts):
+
+** 4. Cross-Platform Sub-Flakes (macOS / BSD)
+#+begin_src bash
+# macOS (nix-darwin)
+# Nix-BSD
+#+end_src
+
+** 5. Maintenance & Flake Updates
+#+begin_src bash
+# Update all inputs in the root flake.lock
+nix flake update
+
+# Update a single input (e.g., nixpkgs or home-manager)
+nix flake lock --update-input nixpkgs
+
+# Clean old generations and optimize the Nix store
+sudo nix-collect-garbage -d
+nix store optimise
+#+end_src
+
+---
+
+* Extending the Flake
+
+** Adding a New System Module
+1. Create ~modules/<category>-modules/<name>-system.nix~.
+2. Define standard NixOS options (~lib.mkEnableOption~, ~lib.mkIf~) under a consistent namespace.
+3. Ensure ~modules/parts.nix~ discovers or imports the new module, then enable it in the target host configuration.
+
+** Adding a New Home Manager Realm
+1. Create ~modules/home-modules/<category>-modules/<name>-realm.nix~.
+2. Declare options in ~modules/home-modules/options.nix~ if shared across realms.
+3. Enable the realm inside ~homes/<user>@<host>/default.nix~ or the host's integrated Home Manager block.
+
+** Adding a New Host or Target
+1. Generate hardware configuration: ~nixos-generate-config --show-hardware-config > profiles/<host>/hardware-configuration.nix~.
+2. Create or reuse a hardware profile under ~profiles/~.
+3. Create the system entrypoint (e.g., under ~systems/x86_64-linux/<role>/<host>/default.nix~) composing the profile, kernel, user modules, and service stack.
+4. Register the new ~nixosConfigurations.<target>~ output in ~flake.nix~ / ~modules/parts.nix~.

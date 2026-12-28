@@ -1,0 +1,346 @@
+binds {
+    // ============================================================
+    // SUPER + NUMBER
+    // ============================================================
+
+    Super+1 { focus-workspace 1 }
+    Super+2 { focus-workspace 2 }
+    Super+3 { focus-workspace 3 }
+    Super+4 { focus-workspace 4 }
+    Super+5 { focus-workspace 5 }
+    Super+6 { focus-workspace 6 }
+    Super+7 { focus-workspace 7 }
+    Super+8 { focus-workspace 8 }
+    Super+9 { focus-workspace 9 }
+    Super+0 { focus-workspace 10 }
+
+
+    // ============================================================
+    // SUPER + A-Z
+    // ============================================================
+
+    Super+A {
+        spawn "android-studio"
+    }
+
+    Super+B {
+        spawn "midori"
+    }
+
+    Super+C {
+        spawn-sh "echo 'C'"
+    }
+
+    Super+D {
+        spawn "noctalia" "msg" "panel-toggle" "launcher"
+    }
+
+    Super+E {
+        spawn "code"
+    }
+
+    Super+F {
+        spawn "thunar"
+    }
+
+    Super+G {
+        spawn "scrcpy"
+    }
+
+    Super+H {
+        spawn-sh "echo 'H'"
+    }
+
+    Super+I {
+        spawn "insomnia"
+    }
+
+    Super+J {
+        spawn-sh "echo 'J'"
+    }
+
+    Super+K {
+        spawn-sh "echo 'K'"
+    }
+
+    Super+L {
+        spawn-sh "echo 'L'"
+    }
+
+    Super+M {
+        spawn "brave" "--ozone-platform=wayland"
+    }
+
+    Super+N {
+        spawn "noctalia" "msg" "panel-toggle" "noctalia/notes:panel"
+    }
+
+    Super+O {
+        spawn-sh "echo 'O'"
+    }
+
+    Super+P {
+        spawn "noctalia" "msg" "panel-toggle" "session"
+    }
+
+    Super+Q {
+        spawn-sh "echo 'Q'"
+    }
+
+    Super+R {
+        spawn-sh "echo 'R'"
+    }
+
+    Super+S {
+        spawn "spotify"
+    }
+
+    Super+T {
+        spawn "noctalia" "msg" "panel-toggle" "nightwatch75/todo:panel"
+    }
+
+    Super+U {
+        spawn-sh "echo 'U'"
+    }
+
+    Super+V {
+        spawn "noctalia" "msg" "panel-toggle" "thepunkoff/pomodoro:panel"
+    }
+
+    Super+W {
+        spawn "webstorm"
+    }
+
+    Super+X {
+        spawn-sh "echo 'X'"
+    }
+
+    Super+Y {
+        spawn-sh "echo 'Y'"
+    }
+
+    Super+Z {
+        spawn-sh "echo 'Z'"
+    }
+
+
+    // ============================================================
+    // SUPER + SPECIAL KEYS
+    // ============================================================
+
+    Super+Escape {
+        close-window
+    }
+
+    Super+BackSpace {
+        spawn "hyprlock"
+    }
+
+    Super+Return {
+        spawn "foot"
+    }
+
+    Super+Tab {
+        toggle-window-floating
+    }
+
+    Super+Grave {
+        toggle-overview
+    }
+
+    Super+Minus {
+        spawn-sh "echo 'hyphen'"
+    }
+
+    Super+Equal {
+        spawn-sh "echo 'equal'"
+    }
+
+    Super+Comma {
+        spawn-sh "echo 'comma'"
+    }
+
+    Super+Period {
+        spawn-sh "echo 'period'"
+    }
+
+    Super+Slash {
+        spawn-sh "echo 'slash'"
+    }
+
+    Super+Apostrophe {
+        spawn-sh "echo 'quote'"
+    }
+
+    Super+Semicolon {
+        spawn-sh "echo 'semicolon'"
+    }
+
+    Super+BackSlash {
+        spawn-sh "echo 'backslash'"
+    }
+
+    Super+BracketLeft {
+        spawn-sh "echo 'left bracket'"
+    }
+
+    Super+BracketRight {
+        spawn-sh "echo 'right bracket'"
+    }
+
+    Super+Space {
+        toggle-overview
+    }
+
+    Super+Delete {
+        spawn "~/.config/hypr/scripts/power.sh"
+    }
+
+
+    // ============================================================
+    // SUPER + F1-F12
+    // ============================================================
+
+    Super+F1 {
+        spawn "nautilus"
+    }
+
+    Super+F2 {
+        spawn-sh "echo 'F2'"
+    }
+
+    Super+F3 {
+        spawn-sh "echo 'F3'"
+    }
+
+    Super+F4 {
+        spawn-sh "echo 'F4'"
+    }
+
+    Super+F5 {
+        spawn-sh "echo 'F5'"
+    }
+
+    Super+F6 {
+        spawn-sh "echo 'F6'"
+    }
+
+    Super+F7 {
+        spawn-sh "echo 'F7'"
+    }
+
+    Super+F8 {
+        spawn-sh "echo 'F8'"
+    }
+
+    Super+F9 {
+        spawn-sh "echo 'F9'"
+    }
+
+    Super+F10 {
+        spawn-sh "echo 'F10'"
+    }
+
+    Super+F11 {
+        spawn-sh "echo 'F11'"
+    }
+
+    Super+F12 {
+        spawn-sh "echo 'F12'"
+    }
+
+
+    // ============================================================
+    // SUPER + NAVIGATION KEYS
+    // EXCLUDING ARROWS
+    // ============================================================
+
+    Super+Home {
+        focus-column-first
+    }
+
+    Super+End {
+        focus-column-last
+    }
+
+    Super+Page_Up {
+        focus-workspace-up
+    }
+
+    Super+Page_Down {
+        focus-workspace-down
+    }
+
+    Super+Insert {
+        spawn-sh "echo 'Insert'"
+    }
+
+
+    // ============================================================
+    // SUPER + KEYPAD
+    // ============================================================
+
+    Super+KP_0 {
+        focus-workspace 10
+    }
+
+    Super+KP_1 {
+        focus-workspace 1
+    }
+
+    Super+KP_2 {
+        focus-workspace 2
+    }
+
+    Super+KP_3 {
+        focus-workspace 3
+    }
+
+    Super+KP_4 {
+        focus-workspace 4
+    }
+
+    Super+KP_5 {
+        focus-workspace 5
+    }
+
+    Super+KP_6 {
+        focus-workspace 6
+    }
+
+    Super+KP_7 {
+        focus-workspace 7
+    }
+
+    Super+KP_8 {
+        focus-workspace 8
+    }
+
+    Super+KP_9 {
+        focus-workspace 9
+    }
+
+    Super+KP_Add {
+        spawn-sh "echo 'KP Add'"
+    }
+
+    Super+KP_Subtract {
+        spawn-sh "echo 'KP Subtract'"
+    }
+
+    Super+KP_Multiply {
+        spawn-sh "echo 'KP Multiply'"
+    }
+
+    Super+KP_Divide {
+        spawn-sh "echo 'KP Divide'"
+    }
+
+    Super+KP_Enter {
+        spawn "foot"
+    }
+
+    Super+KP_Decimal {
+        spawn-sh "echo 'KP Decimal'"
+    }
+}

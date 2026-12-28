@@ -1,0 +1,105 @@
+binds {
+    // ============================================================
+    // SUPER + ARROW — FOCUS
+    // ============================================================
+
+    Super+Left {
+        focus-column-left
+    }
+
+    Super+Right {
+        focus-column-right
+    }
+
+    Super+Up {
+        focus-window-up
+    }
+
+    Super+Down {
+        focus-window-down
+    }
+
+
+    // ============================================================
+    // ALT + ARROW — RESIZE
+    // ============================================================
+
+    Alt+Left {
+        set-column-width "-5%"
+    }
+
+    Alt+Right {
+        set-column-width "+5%"
+    }
+
+    Alt+Up {
+        set-window-height "-5%"
+    }
+
+    Alt+Down {
+        set-window-height "+5%"
+    }
+
+
+    // ============================================================
+    // SUPER + SHIFT + ARROW — FOCUS MONITOR
+    // ============================================================
+
+    Super+Shift+Left {
+        focus-monitor-left
+    }
+
+    Super+Shift+Right {
+        focus-monitor-right
+    }
+
+    Super+Shift+Up {
+        focus-monitor-up
+    }
+
+    Super+Shift+Down {
+        focus-monitor-down
+    }
+
+
+    // ============================================================
+    // SUPER + CTRL + ARROW — MOVE
+    // ============================================================
+
+    Super+Ctrl+Left {
+        move-column-left
+    }
+
+    Super+Ctrl+Right {
+        move-column-right
+    }
+
+    Super+Ctrl+Up {
+        move-window-up
+    }
+
+    Super+Ctrl+Down {
+        move-window-down
+    }
+
+
+    // ============================================================
+    // SUPER + CTRL + SHIFT + ARROW — MOVE TO MONITOR
+    // ============================================================
+
+    Super+Ctrl+Shift+Left {
+        move-column-to-monitor-left
+    }
+
+    Super+Ctrl+Shift+Right {
+        move-column-to-monitor-right
+    }
+
+    Super+Ctrl+Shift+Up {
+        move-column-to-monitor-up
+    }
+
+    Super+Ctrl+Shift+Down {
+        move-column-to-monitor-down
+    }
+}

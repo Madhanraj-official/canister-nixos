@@ -1,0 +1,150 @@
+# ─────────────────────────────────────────────
+# User & Identity
+# ─────────────────────────────────────────────
+
+[user]
+    name = Madhanraj-official
+    email = www.madhanraj.official@gmail.com
+
+[init]
+    defaultBranch = main
+
+# ─────────────────────────────────────────────
+# Core & System Mechanics
+# ─────────────────────────────────────────────
+
+[core]
+    autocrlf = input
+    whitespace = trailing-space,space-before-tab,indent-with-non-tab,cr-at-eol
+    fileMode = true
+    preloadIndex = true
+    fsmonitor = true
+    quotePath = false
+    pager = less -RFX
+
+[help]
+    autocorrect = prompt
+
+# ─────────────────────────────────────────────
+# Workflow & Navigation
+# ─────────────────────────────────────────────
+
+[pull]
+    rebase = false
+
+[push]
+    default = simple
+    autoSetupRemote = true
+    followTags = true
+
+[rebase]
+    autoStash = true
+    missingCommitsCheck = error
+
+[stash]
+    showIncludeUntracked = true
+
+[fetch]
+    prune = true
+    pruneTags = true
+    writeCommitGraph = true
+
+[branch]
+    sort = -committerdate
+
+[tag]
+    sort = version:refname
+
+[column]
+    ui = auto
+
+# ─────────────────────────────────────────────
+# Log, Diff, Merge & Conflict Resolution
+# ─────────────────────────────────────────────
+
+[log]
+    date = iso
+    abbrevCommit = true
+
+[status]
+    branch = true
+    showUntrackedFiles = all
+    submoduleSummary = true
+
+[color]
+    ui = auto
+
+[rerere]
+    enabled = true
+    autoupdate = true
+
+[merge]
+    conflictStyle = zdiff3
+    autoStash = true
+
+[diff]
+    algorithm = histogram
+    colorMoved = zebra
+    mnemonicPrefix = true
+    renames = copies
+
+[submodule]
+    recurse = true
+
+# ─────────────────────────────────────────────
+# Productivity Aliases
+# ─────────────────────────────────────────────
+
+[alias]
+    s = status -s
+    co = checkout
+    br = branch
+    ci = commit
+    st = stash
+    stl = stash list
+    stp = stash pop
+    lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+    lga = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --all
+    unstage = reset HEAD --
+    last = log -1 HEAD
+    undo = reset --soft HEAD~1
+    cleanup = "!git branch --merged | grep -v '\\*\\|main\\|master\\|dev' | xargs -n 1 git branch -d"
+
+# ─────────────────────────────────────────────
+# Git LFS
+# ─────────────────────────────────────────────
+
+[filter "lfs"]
+    clean = git-lfs clean -- %f
+    smudge = git-lfs smudge -- %f
+    process = git-lfs filter-process
+    required = true
+
+# ─────────────────────────────────────────────
+# Authentication
+# ─────────────────────────────────────────────
+
+[credential "https://github.com"]
+    helper =
+    helper = !gh auth git-credential
+
+[credential "https://gist.github.com"]
+    helper =
+    helper = !gh auth git-credential
+
+[credential "https://gitlab.com"]
+    helper =
+    helper = !glab auth git-credential
+
+[credential]
+    helper = store
+
+# ─────────────────────────────────────────────
+# System, Network & Safe Paths
+# ─────────────────────────────────────────────
+
+[http]
+    version = HTTP/1.1
+
+[safe]
+    directory = /home/madhanraj-official/.dotfile/nixos

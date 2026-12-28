@@ -1,0 +1,8 @@
+# created by KDE Plasma, Tue Aug 18 00:22:53 2026
+#
+
+gtk-alternative-button-order = 1
+
+gtk-theme-name="Gruvbox-Dark-Green"
+gtk-cursor-theme-name = "GoogleDot-Black"
+gtk-cursor-theme-size = 24

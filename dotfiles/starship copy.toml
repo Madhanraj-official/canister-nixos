@@ -1,0 +1,564 @@
+# ╔══════════════════════════════════════════════════════════════════════════════╗
+# ║                         STARSHIP — GRUVBOX                                    ║
+# ║                     Advanced Developer Prompt                               ║
+# ║                                                                            ║
+# ║  Theme: Gruvbox Dark                                                       ║
+# ║  Style: Information-dense / developer / minimal-noise                      ║
+# ║  Font: Nerd Font recommended                                               ║
+# ╚══════════════════════════════════════════════════════════════════════════════╝
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# ──────────────────────────────────────────────────────────────────────────────
+# GLOBAL
+# ──────────────────────────────────────────────────────────────────────────────
+
+add_newline = true
+
+command_timeout = 1000
+scan_timeout = 30
+
+follow_symlinks = true
+
+# Prompt layout
+format = """
+$os\
+$username\
+$hostname\
+$directory\
+$git_branch\
+$git_status\
+$git_state\
+$fill\
+$cmd_duration\
+$time\
+$line_break\
+$status\
+$character"""
+
+right_format = """
+$docker_context\
+$kubernetes\
+$terraform\
+$nix_shell\
+$python\
+$nodejs\
+$rust\
+$golang\
+$java\
+$dart\
+$flutter\
+$package\
+"""
+
+# ──────────────────────────────────────────────────────────────────────────────
+# PALETTE — GRUVBOX DARK
+# ──────────────────────────────────────────────────────────────────────────────
+
+palette = "gruvbox_dark"
+
+[palettes.gruvbox_dark]
+
+# Gruvbox Dark
+bg0_hard = "#1d2021"
+bg0 = "#282828"
+bg0_soft = "#32302f"
+
+bg1 = "#3c3836"
+bg2 = "#504945"
+bg3 = "#665c54"
+
+fg0 = "#fbf1c7"
+fg1 = "#ebdbb2"
+fg2 = "#d5c4a1"
+fg3 = "#bdae93"
+fg4 = "#a89984"
+
+red = "#cc241d"
+red_bright = "#fb4934"
+
+green = "#98971a"
+green_bright = "#b8bb26"
+
+yellow = "#d79921"
+yellow_bright = "#fabd2f"
+
+blue = "#458588"
+blue_bright = "#83a598"
+
+purple = "#b16286"
+purple_bright = "#d3869b"
+
+aqua = "#689d6a"
+aqua_bright = "#8ec07c"
+
+orange = "#d65d0e"
+orange_bright = "#fe8019"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# FILL
+# ──────────────────────────────────────────────────────────────────────────────
+
+[fill]
+symbol = " "
+
+# ──────────────────────────────────────────────────────────────────────────────
+# OS
+# ──────────────────────────────────────────────────────────────────────────────
+
+[os]
+disabled = false
+style = "fg:fg1"
+
+[os.symbols]
+Arch = " "
+Artix = " "
+Debian = " "
+Fedora = " "
+NixOS = " "
+Ubuntu = " "
+Windows = "󰍲 "
+Macos = " "
+Android = " "
+Unknown = " "
+
+# ──────────────────────────────────────────────────────────────────────────────
+# USERNAME
+# ──────────────────────────────────────────────────────────────────────────────
+
+[username]
+show_always = true
+style_user = "fg:yellow_bright"
+style_root = "fg:red_bright"
+format = "[$user]($style)"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# HOSTNAME
+# ──────────────────────────────────────────────────────────────────────────────
+
+[hostname]
+ssh_only = false
+ssh_symbol = "󰣀 "
+trim_at = "."
+style = "fg:aqua_bright"
+format = "[@$hostname]($style)"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# DIRECTORY
+# ──────────────────────────────────────────────────────────────────────────────
+
+[directory]
+style = "fg:blue_bright"
+format = " [󰉋 $path]($style)[$read_only]($read_only_style)"
+truncation_length = 5
+truncation_symbol = "…/"
+home_symbol = "~"
+
+read_only = " 󰌾"
+read_only_style = "fg:red_bright"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# DIRECTORY SUBSTITUTIONS
+# ──────────────────────────────────────────────────────────────────────────────
+
+[directory.substitutions]
+"~/Projects" = "󰲋 Projects"
+"~/Developer" = "󰲋 Dev"
+"~/Documents" = "󰈙 Docs"
+"~/Downloads" = "󰇚 Downloads"
+"~/Pictures" = "󰉏 Pictures"
+"~/Videos" = "󰕧 Videos"
+"~/.config" = " config"
+"~/.local" = "󰘦 local"
+"~/.cache" = "󰪺 cache"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# GIT BRANCH
+# ──────────────────────────────────────────────────────────────────────────────
+
+[git_branch]
+symbol = " "
+style = "fg:purple_bright"
+format = " [$symbol$branch]($style)"
+
+truncation_length = 32
+truncation_symbol = "…"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# GIT STATUS
+# ──────────────────────────────────────────────────────────────────────────────
+
+[git_status]
+style = "fg:orange_bright"
+
+format = """
+[ \
+$conflicted\
+$untracked\
+$modified\
+$staged\
+$renamed\
+$deleted\
+$ahead_behind\
+$stashed\
+]($style)"""
+
+conflicted = "󰞇 ${count}"
+untracked = "?${count}"
+modified = "M${count}"
+staged = "S${count}"
+renamed = "R${count}"
+deleted = "D${count}"
+stashed = "󰏗 ${count}"
+
+ahead = "⇡${count}"
+behind = "⇣${count}"
+diverged = "⇕${ahead_count}/${behind_count}"
+
+up_to_date = ""
+
+# ──────────────────────────────────────────────────────────────────────────────
+# GIT STATE
+# ──────────────────────────────────────────────────────────────────────────────
+
+[git_state]
+style = "fg:red_bright"
+format = " [$state( $progress_current/$progress_total)]($style)"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# PACKAGE
+# ──────────────────────────────────────────────────────────────────────────────
+
+[package]
+symbol = "󰏗 "
+style = "fg:yellow_bright"
+format = "[$symbol$version]($style) "
+
+# ──────────────────────────────────────────────────────────────────────────────
+# PYTHON
+# ──────────────────────────────────────────────────────────────────────────────
+
+[python]
+symbol = " "
+style = "fg:blue_bright"
+
+format = """
+[$symbol$pyenv_prefix($version)( \\($virtualenv\\))]($style)"""
+
+pyenv_version_name = true
+pyenv_prefix = "pyenv "
+
+python_binary = ["python", "python3"]
+
+# ──────────────────────────────────────────────────────────────────────────────
+# NODE.JS
+# ──────────────────────────────────────────────────────────────────────────────
+
+[nodejs]
+symbol = " "
+style = "fg:green_bright"
+
+format = "[$symbol$version]($style) "
+
+detect_files = [
+    "package.json",
+    ".node-version",
+    ".nvmrc"
+]
+
+detect_folders = [
+    "node_modules"
+]
+
+# ──────────────────────────────────────────────────────────────────────────────
+# RUST
+# ──────────────────────────────────────────────────────────────────────────────
+
+[rust]
+symbol = " "
+style = "fg:orange_bright"
+format = "[$symbol$version]($style) "
+
+detect_files = [
+    "Cargo.toml",
+    "Cargo.lock"
+]
+
+# ──────────────────────────────────────────────────────────────────────────────
+# GO
+# ──────────────────────────────────────────────────────────────────────────────
+
+[golang]
+symbol = " "
+style = "fg:blue_bright"
+format = "[$symbol$version]($style) "
+
+detect_files = [
+    "go.mod",
+    "go.sum",
+    "go.work",
+    "go.work.sum"
+]
+
+# ──────────────────────────────────────────────────────────────────────────────
+# JAVA
+# ──────────────────────────────────────────────────────────────────────────────
+
+[java]
+symbol = " "
+style = "fg:red_bright"
+format = "[$symbol$version]($style) "
+
+detect_files = [
+    "pom.xml",
+    "build.gradle",
+    "build.gradle.kts",
+    "settings.gradle",
+    "settings.gradle.kts"
+]
+
+# ──────────────────────────────────────────────────────────────────────────────
+# DART
+# ──────────────────────────────────────────────────────────────────────────────
+
+[dart]
+symbol = " "
+style = "fg:blue_bright"
+format = "[$symbol$version]($style) "
+
+detect_files = [
+    "pubspec.yaml",
+    "pubspec.lock"
+]
+
+# ──────────────────────────────────────────────────────────────────────────────
+# FLUTTER
+# ──────────────────────────────────────────────────────────────────────────────
+
+[custom.flutter]
+command = "flutter --version 2>/dev/null | head -1 | sed 's/.*Flutter \\([^ ]*\\).*/\\1/'"
+when = "test -f pubspec.yaml && command -v flutter >/dev/null 2>&1"
+symbol = "󰍂 "
+style = "fg:blue_bright"
+format = "[$symbol$output]($style) "
+
+# ──────────────────────────────────────────────────────────────────────────────
+# DOCKER
+# ──────────────────────────────────────────────────────────────────────────────
+
+[docker_context]
+symbol = " "
+style = "fg:blue_bright"
+
+format = "[$symbol$context]($style) "
+
+only_with_files = true
+
+detect_files = [
+    "docker-compose.yml",
+    "docker-compose.yaml",
+    "compose.yml",
+    "compose.yaml",
+    "Dockerfile"
+]
+
+# ──────────────────────────────────────────────────────────────────────────────
+# KUBERNETES
+# ──────────────────────────────────────────────────────────────────────────────
+
+[kubernetes]
+symbol = "󱃾 "
+style = "fg:aqua_bright"
+
+format = "[$symbol$context( \\($namespace\\))]($style) "
+
+disabled = false
+
+# ──────────────────────────────────────────────────────────────────────────────
+# TERRAFORM
+# ──────────────────────────────────────────────────────────────────────────────
+
+[terraform]
+symbol = "󱁢 "
+style = "fg:purple_bright"
+
+format = "[$symbol$workspace]($style) "
+
+# ──────────────────────────────────────────────────────────────────────────────
+# NIX SHELL
+# ──────────────────────────────────────────────────────────────────────────────
+
+[nix_shell]
+symbol = " "
+style = "fg:blue_bright"
+
+format = "[$symbol$name]($style) "
+
+impure_msg = "impure"
+pure_msg = "pure"
+unknown_msg = "unknown"
+
+heuristic = true
+
+# ──────────────────────────────────────────────────────────────────────────────
+# CMD DURATION
+# ──────────────────────────────────────────────────────────────────────────────
+
+[cmd_duration]
+min_time = 2000
+show_milliseconds = false
+
+style = "fg:yellow_bright"
+
+format = "[󱎫 $duration]($style)"
+
+show_notifications = false
+
+# ──────────────────────────────────────────────────────────────────────────────
+# TIME
+# ──────────────────────────────────────────────────────────────────────────────
+
+[time]
+disabled = false
+
+time_format = "%H:%M:%S"
+style = "fg:fg4"
+
+format = " [$time]($style)"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# STATUS
+# ──────────────────────────────────────────────────────────────────────────────
+
+[status]
+disabled = false
+
+symbol = "✘"
+success_symbol = ""
+not_executable_symbol = "󰀨"
+not_found_symbol = "󰍉"
+sigint_symbol = "󰜺"
+signal_symbol = "󰜺"
+
+style = "fg:red_bright"
+
+format = "[$symbol $status]($style) "
+
+map_symbol = true
+
+# ──────────────────────────────────────────────────────────────────────────────
+# CHARACTER
+# ──────────────────────────────────────────────────────────────────────────────
+
+[character]
+
+success_symbol = "[❯](fg:green_bright)"
+error_symbol = "[❯](fg:red_bright)"
+vimcmd_symbol = "[❮](fg:yellow_bright)"
+vimcmd_replace_one_symbol = "[❮](fg:orange_bright)"
+vimcmd_replace_symbol = "[❮](fg:orange_bright)"
+vimcmd_visual_symbol = "[❮](fg:purple_bright)"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# JOBS
+# ──────────────────────────────────────────────────────────────────────────────
+
+[jobs]
+symbol = "󰜎 "
+style = "fg:yellow_bright"
+number_threshold = 1
+format = "[$symbol$number]($style) "
+
+# ──────────────────────────────────────────────────────────────────────────────
+# SHELL
+# ──────────────────────────────────────────────────────────────────────────────
+
+[shell]
+disabled = true
+
+# ──────────────────────────────────────────────────────────────────────────────
+# MEMORY USAGE
+# ──────────────────────────────────────────────────────────────────────────────
+
+[memory_usage]
+disabled = true
+
+threshold = 75
+symbol = "󰍛 "
+style = "fg:red_bright"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# CUSTOM — CURRENT KERNEL
+# ──────────────────────────────────────────────────────────────────────────────
+
+[custom.kernel]
+command = "uname -r"
+when = "test -n \"$STARSHIP_SHELL\""
+symbol = "󰌽 "
+style = "fg:fg4"
+format = "[$symbol$output]($style) "
+
+disabled = true
+
+# ──────────────────────────────────────────────────────────────────────────────
+# CUSTOM — SSH
+# ──────────────────────────────────────────────────────────────────────────────
+
+[custom.ssh]
+command = "echo ssh"
+when = "test -n \"$SSH_CONNECTION\""
+symbol = "󰣀 "
+style = "fg:red_bright"
+format = "[$symbol$output]($style) "
+
+disabled = false
+
+# ──────────────────────────────────────────────────────────────────────────────
+# CUSTOM — DEVCONTAINER
+# ──────────────────────────────────────────────────────────────────────────────
+
+[custom.devcontainer]
+command = "echo devcontainer"
+when = "test -f /.dockerenv || test -n \"$REMOTE_CONTAINERS\""
+symbol = "󰡨 "
+style = "fg:blue_bright"
+format = "[$symbol$output]($style) "
+
+# ──────────────────────────────────────────────────────────────────────────────
+# CUSTOM — DIRTY REPO
+# ──────────────────────────────────────────────────────────────────────────────
+
+[custom.repo]
+command = "basename \"$(git rev-parse --show-toplevel 2>/dev/null)\""
+when = "git rev-parse --is-inside-work-tree >/dev/null 2>&1"
+symbol = "󰊢 "
+style = "fg:purple_bright"
+format = "[$symbol$output]($style) "
+
+disabled = true
+
+# ──────────────────────────────────────────────────────────────────────────────
+# CUSTOM — BATTERY
+# ──────────────────────────────────────────────────────────────────────────────
+
+[custom.battery]
+command = "cat /sys/class/power_supply/BAT0/capacity 2>/dev/null"
+when = "test -f /sys/class/power_supply/BAT0/capacity"
+symbol = "󰁹 "
+style = "fg:green_bright"
+format = "[$symbol$output%]($style) "
+
+disabled = true
+
+# ──────────────────────────────────────────────────────────────────────────────
+# CUSTOM — CURRENT USER
+# ──────────────────────────────────────────────────────────────────────────────
+
+[custom.user]
+command = "whoami"
+when = "true"
+symbol = "󰀄 "
+style = "fg:yellow_bright"
+format = "[$symbol$output]($style) "
+
+disabled = true

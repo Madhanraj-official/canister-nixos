@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE abiword PUBLIC "-//ABISOURCE//DTD AWML 1.0 Strict//EN" "http://www.abisource.com/awml.dtd">
+<abiword template="false" xmlns:ct="http://www.abisource.com/changetracking.dtd" xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:math="http://www.w3.org/1998/Math/MathML" xid-max="466" xmlns:dc="http://purl.org/dc/elements/1.1/" fileformat="1.1" xmlns:svg="http://www.w3.org/2000/svg" xmlns:awml="http://www.abisource.com/awml.dtd" xmlns="http://www.abisource.com/awml.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" version="3.0.8" xml:space="preserve" props="dom-dir:ltr; document-footnote-restart-section:0; document-endnote-type:numeric; document-endnote-place-enddoc:1; document-endnote-initial:1; lang:en-US; document-endnote-restart-section:0; document-footnote-restart-page:0; document-footnote-type:numeric; document-footnote-initial:1; document-endnote-place-endsection:0">
+<!-- ======================================================================== -->
+<!-- This file is an AbiWord document.                                        -->
+<!-- AbiWord is a free, Open Source word processor.                           -->
+<!-- More information about AbiWord is available at http://www.abisource.com/ -->
+<!-- You should not edit this file by hand.                                   -->
+<!-- ======================================================================== -->
+
+<metadata>
+<m key="abiword.generator">AbiWord</m>
+<m key="dc.format">application/x-abiword</m>
+</metadata>
+<rdf>
+</rdf>
+<styles>
+<s type="P" name="Normal" basedon="" followedby="Current Settings" props="font-family:Times New Roman; margin-top:0pt; font-variant:normal; margin-left:0pt; text-indent:0in; widows:2; font-style:normal; font-weight:normal; text-decoration:none; color:000000; line-height:1.0; text-align:left; margin-bottom:0pt; text-position:normal; margin-right:0pt; bgcolor:transparent; font-size:12pt; font-stretch:normal"/>
+</styles>
+<pagesize pagetype="A4" orientation="portrait" width="210.000000" height="297.000000" units="mm" page-scale="1.000000"/>
+<section xid="1">
+<p style="Normal" xid="2" props="text-align:left; dom-dir:ltr">#USE_POWERLINE="true"</p>
+<p style="Normal" xid="3" props="text-align:left; dom-dir:ltr">#HAS_WIDECHARS="false"</p>
+<p style="Normal" xid="4" props="text-align:left; dom-dir:ltr">#if [[ -e /usr/share/zsh/manjaro-zsh-config ]]; then</p>
+<p style="Normal" xid="5" props="text-align:left; dom-dir:ltr">#  source /usr/share/zsh/manjaro-zsh-config</p>
+<p style="Normal" xid="6" props="text-align:left; dom-dir:ltr">#fi</p>
+<p style="Normal" xid="7" props="text-align:left; dom-dir:ltr"># Use manjaro zsh prompt</p>
+<p style="Normal" xid="8" props="text-align:left; dom-dir:ltr">#if [[ -e /usr/share/zsh/manjaro-zsh-prompt ]]; then</p>
+<p style="Normal" xid="9" props="text-align:left; dom-dir:ltr">#  source /usr/share/zsh/manjaro-zsh-prompt</p>
+<p style="Normal" xid="10" props="text-align:left; dom-dir:ltr">#fi</p>
+<p style="Normal" xid="11" props="text-align:left; dom-dir:ltr">#typeset -g POWERLEVEL9K_INSTANT_PROMPT=off</p>
+<p style="Normal" xid="12"># ==================================================</p>
+<p style="Normal" xid="13" props="text-align:left; dom-dir:ltr"># ZSH VIM MODE</p>
+<p style="Normal" xid="14"><c></c></p>
+<p style="Normal" xid="15" props="text-align:left; dom-dir:ltr"># Enable Vim mode</p>
+<p style="Normal" xid="16" props="text-align:left; dom-dir:ltr">bindkey -v</p>
+<p style="Normal" xid="17"><c></c></p>
+<p style="Normal" xid="18" props="text-align:left; dom-dir:ltr"># Fast ESC response</p>
+<p style="Normal" xid="19" props="text-align:left; dom-dir:ltr">export KEYTIMEOUT=1</p>
+<p style="Normal" xid="20"><c></c></p>
+<p style="Normal" xid="21" props="text-align:left; dom-dir:ltr"># Use Vim / Neovim to edit command line</p>
+<p style="Normal" xid="22" props="text-align:left; dom-dir:ltr">export EDITOR=nvim   # change to vim if needed</p>
+<p style="Normal" xid="23" props="text-align:left; dom-dir:ltr">export VISUAL=nvim</p>
+<p style="Normal" xid="24"><c></c></p>
+<p style="Normal" xid="25"># ==================================================</p>
+<p style="Normal" xid="26" props="text-align:left; dom-dir:ltr"># GENERAL SETTINGS</p>
+<p style="Normal" xid="27"># ==================================================</p>
+<p style="Normal" xid="28"><c></c></p>
+<p style="Normal" xid="29" props="text-align:left; dom-dir:ltr"># Start in insert mode</p>
+<p style="Normal" xid="30" props="text-align:left; dom-dir:ltr">bindkey -M vicmd '^[' vi-cmd-mode</p>
+<p style="Normal" xid="31"><c></c></p>
+<p style="Normal" xid="32"># ==================================================</p>
+<p style="Normal" xid="33" props="text-align:left; dom-dir:ltr"># INSERT MODE (viins)</p>
+<p style="Normal" xid="34"># ==================================================</p>
+<p style="Normal" xid="35"><c></c></p>
+<p style="Normal" xid="36" props="text-align:left; dom-dir:ltr"># ---- ESC alternatives ----</p>
+<p style="Normal" xid="37" props="text-align:left; dom-dir:ltr">bindkey -M viins 'jk' vi-cmd-mode</p>
+<p style="Normal" xid="38" props="text-align:left; dom-dir:ltr">bindkey -M viins 'jj' vi-cmd-mode</p>
+<p style="Normal" xid="39"><c></c></p>
+<p style="Normal" xid="40" props="text-align:left; dom-dir:ltr"># ---- Cursor movement (Vim-like) ----</p>
+<p style="Normal" xid="41" props="text-align:left; dom-dir:ltr">bindkey -M viins '^h' backward-char</p>
+<p style="Normal" xid="42" props="text-align:left; dom-dir:ltr">bindkey -M viins '^l' forward-char</p>
+<p style="Normal" xid="43" props="text-align:left; dom-dir:ltr">bindkey -M viins '^j' down-line-or-history</p>
+<p style="Normal" xid="44" props="text-align:left; dom-dir:ltr">bindkey -M viins '^k' up-line-or-history</p>
+<p style="Normal" xid="45"><c></c></p>
+<p style="Normal" xid="46" props="text-align:left; dom-dir:ltr"># ---- Line navigation ----</p>
+<p style="Normal" xid="47" props="text-align:left; dom-dir:ltr">bindkey -M viins '^a' beginning-of-line</p>
+<p style="Normal" xid="48" props="text-align:left; dom-dir:ltr">bindkey -M viins '^e' end-of-line</p>
+<p style="Normal" xid="49"><c></c></p>
+<p style="Normal" xid="50" props="text-align:left; dom-dir:ltr"># ---- Word navigation ----</p>
+<p style="Normal" xid="51" props="text-align:left; dom-dir:ltr">bindkey -M viins '^[b' backward-word</p>
+<p style="Normal" xid="52" props="text-align:left; dom-dir:ltr">bindkey -M viins '^[w' forward-word</p>
+<p style="Normal" xid="53"><c></c></p>
+<p style="Normal" xid="54" props="text-align:left; dom-dir:ltr"># ---- Deletion ----</p>
+<p style="Normal" xid="55" props="text-align:left; dom-dir:ltr">bindkey -M viins '^u' backward-kill-line</p>
+<p style="Normal" xid="56" props="text-align:left; dom-dir:ltr">bindkey -M viins '^k' kill-line</p>
+<p style="Normal" xid="57" props="text-align:left; dom-dir:ltr">bindkey -M viins '^w' backward-kill-word</p>
+<p style="Normal" xid="58" props="text-align:left; dom-dir:ltr">bindkey -M viins '^?' backward-delete-char</p>
+<p style="Normal" xid="59"><c></c></p>
+<p style="Normal" xid="60" props="text-align:left; dom-dir:ltr"># ---- Undo ----</p>
+<p style="Normal" xid="61" props="text-align:left; dom-dir:ltr">bindkey -M viins '^_' undo</p>
+<p style="Normal" xid="62"><c></c></p>
+<p style="Normal" xid="63" props="text-align:left; dom-dir:ltr"># ---- Paste ----</p>
+<p style="Normal" xid="64" props="text-align:left; dom-dir:ltr">bindkey -M viins '^y' yank</p>
+<p style="Normal" xid="65" props="text-align:left; dom-dir:ltr">bindkey -M viins '^p' yank-pop</p>
+<p style="Normal" xid="66"><c></c></p>
+<p style="Normal" xid="67" props="text-align:left; dom-dir:ltr"># ---- Edit current command in Vim ----</p>
+<p style="Normal" xid="68" props="text-align:left; dom-dir:ltr">bindkey -M viins '^v' edit-command-line</p>
+<p style="Normal" xid="69"><c></c></p>
+<p style="Normal" xid="70"># ==================================================</p>
+<p style="Normal" xid="71" props="text-align:left; dom-dir:ltr"># NORMAL MODE (vicmd)</p>
+<p style="Normal" xid="72"># ==================================================</p>
+<p style="Normal" xid="73"><c></c></p>
+<p style="Normal" xid="74" props="text-align:left; dom-dir:ltr"># ---- Line navigation ----</p>
+<p style="Normal" xid="75" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'H' beginning-of-line</p>
+<p style="Normal" xid="76" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'L' end-of-line</p>
+<p style="Normal" xid="77" props="text-align:left; dom-dir:ltr">bindkey -M vicmd '0' beginning-of-line</p>
+<p style="Normal" xid="78" props="text-align:left; dom-dir:ltr">bindkey -M vicmd '$' end-of-line</p>
+<p style="Normal" xid="79"><c></c></p>
+<p style="Normal" xid="80" props="text-align:left; dom-dir:ltr"># ---- Word movement ----</p>
+<p style="Normal" xid="81" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'w' forward-word</p>
+<p style="Normal" xid="82" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'b' backward-word</p>
+<p style="Normal" xid="83" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'e' forward-word-end</p>
+<p style="Normal" xid="84"><c></c></p>
+<p style="Normal" xid="85" props="text-align:left; dom-dir:ltr"># ---- History navigation ----</p>
+<p style="Normal" xid="86" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'k' up-line-or-history</p>
+<p style="Normal" xid="87" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'j' down-line-or-history</p>
+<p style="Normal" xid="88"><c></c></p>
+<p style="Normal" xid="89" props="text-align:left; dom-dir:ltr"># ---- Delete / change ----</p>
+<p style="Normal" xid="90" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'x' delete-char</p>
+<p style="Normal" xid="91" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'dd' kill-whole-line</p>
+<p style="Normal" xid="92" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'cc' kill-whole-line</p>
+<p style="Normal" xid="93"><c></c></p>
+<p style="Normal" xid="94" props="text-align:left; dom-dir:ltr"># ---- Yank / paste ----</p>
+<p style="Normal" xid="95" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'yy' yank-whole-line</p>
+<p style="Normal" xid="96" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'p' yank-pop</p>
+<p style="Normal" xid="97"><c></c></p>
+<p style="Normal" xid="98" props="text-align:left; dom-dir:ltr"># ---- Undo / redo ----</p>
+<p style="Normal" xid="99" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'u' undo</p>
+<p style="Normal" xid="100" props="text-align:left; dom-dir:ltr">bindkey -M vicmd '^r' redo</p>
+<p style="Normal" xid="101"><c></c></p>
+<p style="Normal" xid="102" props="text-align:left; dom-dir:ltr"># ---- Search history ----</p>
+<p style="Normal" xid="103" props="text-align:left; dom-dir:ltr">bindkey -M vicmd '/' history-incremental-search-backward</p>
+<p style="Normal" xid="104" props="text-align:left; dom-dir:ltr">bindkey -M vicmd '?' history-incremental-search-forward</p>
+<p style="Normal" xid="105" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'n' history-search-forward</p>
+<p style="Normal" xid="106" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'N' history-search-backward</p>
+<p style="Normal" xid="107"><c></c></p>
+<p style="Normal" xid="108" props="text-align:left; dom-dir:ltr"># ---- Edit command in Vim ----</p>
+<p style="Normal" xid="109" props="text-align:left; dom-dir:ltr">bindkey -M vicmd 'v' edit-command-line</p>
+<p style="Normal" xid="110"><c></c></p>
+<p style="Normal" xid="111" props="text-align:left; dom-dir:ltr"># ---- Clear screen (like :cls) ----</p>
+<p style="Normal" xid="112" props="text-align:left; dom-dir:ltr">clear-screen-widget() {</p>
+<p style="Normal" xid="113" props="text-align:left; dom-dir:ltr">  clear</p>
+<p style="Normal" xid="114" props="text-align:left; dom-dir:ltr">  zle reset-prompt</p>
+<p style="Normal" xid="115">}</p>
+<p style="Normal" xid="116" props="text-align:left; dom-dir:ltr">zle -N clear-screen-widget</p>
+<p style="Normal" xid="117" props="text-align:left; dom-dir:ltr">bindkey -M vicmd ':' clear-screen-widget</p>
+<p style="Normal" xid="118"><c></c></p>
+<p style="Normal" xid="119"># ==================================================</p>
+<p style="Normal" xid="120" props="text-align:left; dom-dir:ltr"># VISUAL MODE (limited in zsh but useful)</p>
+<p style="Normal" xid="121"># ==================================================</p>
+<p style="Normal" xid="122"><c></c></p>
+<p style="Normal" xid="123" props="text-align:left; dom-dir:ltr">bindkey -M visual 'y' yank</p>
+<p style="Normal" xid="124" props="text-align:left; dom-dir:ltr">bindkey -M visual 'd' kill-region</p>
+<p style="Normal" xid="125"><c></c></p>
+<p style="Normal" xid="126"># ==================================================</p>
+<p style="Normal" xid="127" props="text-align:left; dom-dir:ltr"># DISABLE ARROW KEYS (TRUE VIM MODE)</p>
+<p style="Normal" xid="128"># ==================================================</p>
+<p style="Normal" xid="129">#</p>
+<p style="Normal" xid="130" props="text-align:left; dom-dir:ltr"># for keymap in viins vicmd; do</p>
+<p style="Normal" xid="131" props="text-align:left; dom-dir:ltr">#   bindkey -M $keymap '^[[A' undefined-key</p>
+<p style="Normal" xid="132" props="text-align:left; dom-dir:ltr">#   bindkey -M $keymap '^[[B' undefined-key</p>
+<p style="Normal" xid="133" props="text-align:left; dom-dir:ltr">#   bindkey -M $keymap '^[[C' undefined-key</p>
+<p style="Normal" xid="134" props="text-align:left; dom-dir:ltr">#   bindkey -M $keymap '^[[D' undefined-key</p>
+<p style="Normal" xid="135" props="text-align:left; dom-dir:ltr">#   bindkey -M $keymap '^[OA' undefined-key</p>
+<p style="Normal" xid="136" props="text-align:left; dom-dir:ltr">#   bindkey -M $keymap '^[OB' undefined-key</p>
+<p style="Normal" xid="137" props="text-align:left; dom-dir:ltr">#   bindkey -M $keymap '^[OC' undefined-key</p>
+<p style="Normal" xid="138" props="text-align:left; dom-dir:ltr">#   bindkey -M $keymap '^[OD' undefined-key</p>
+<p style="Normal" xid="139" props="text-align:left; dom-dir:ltr"># done</p>
+<p style="Normal" xid="140"><c></c></p>
+<p style="Normal" xid="141"># ==================================================</p>
+<p style="Normal" xid="142" props="text-align:left; dom-dir:ltr"># OPTIONAL: LEADER KEY (SPACE)</p>
+<p style="Normal" xid="143"># ==================================================</p>
+<p style="Normal" xid="144"><c></c></p>
+<p style="Normal" xid="145" props="text-align:left; dom-dir:ltr">leader-run-make() { make }</p>
+<p style="Normal" xid="146" props="text-align:left; dom-dir:ltr">leader-clear() { clear }</p>
+<p style="Normal" xid="147"><c></c></p>
+<p style="Normal" xid="148" props="text-align:left; dom-dir:ltr">zle -N leader-run-make</p>
+<p style="Normal" xid="149" props="text-align:left; dom-dir:ltr">zle -N leader-clear</p>
+<p style="Normal" xid="150"><c></c></p>
+<p style="Normal" xid="151" props="text-align:left; dom-dir:ltr">bindkey -M vicmd ' space m' leader-run-make</p>
+<p style="Normal" xid="152" props="text-align:left; dom-dir:ltr">bindkey -M vicmd ' space c' leader-clear</p>
+<p style="Normal" xid="153"><c></c></p>
+<p style="Normal" xid="154" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="155" props="text-align:left; dom-dir:ltr"># VIM MACRO</p>
+<p style="Normal" xid="156" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="157" props="text-align:left; dom-dir:ltr">alias ':q'='exit'</p>
+<p style="Normal" xid="158" props="text-align:left; dom-dir:ltr">alias ':c'='clear'</p>
+<p style="Normal" xid="159" props="text-align:left; dom-dir:ltr">alias ':e'='touch'</p>
+<p style="Normal" xid="160" props="text-align:left; dom-dir:ltr">alias ':E'='nvim'</p>
+<p style="Normal" xid="161" props="text-align:left; dom-dir:ltr">alias 'm'= 'mkdir @'</p>
+<p style="Normal" xid="162"><c></c></p>
+<p style="Normal" xid="163" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="164" props="text-align:left; dom-dir:ltr"># BASIC ENVIRONMENT</p>
+<p style="Normal" xid="165" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="166" props="text-align:left; dom-dir:ltr">export LANG="en_US.UTF-8"</p>
+<p style="Normal" xid="167" props="text-align:left; dom-dir:ltr">export LC_ALL="en_US.UTF-8"</p>
+<p style="Normal" xid="168" props="text-align:left; dom-dir:ltr">export PAGER="less"</p>
+<p style="Normal" xid="169"><c></c></p>
+<p style="Normal" xid="170" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="171" props="text-align:left; dom-dir:ltr"># PATHS &amp; PROJECTS</p>
+<p style="Normal" xid="172" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="173" props="text-align:left; dom-dir:ltr">export DEV_HOME="$HOME/dev"</p>
+<p style="Normal" xid="174" props="text-align:left; dom-dir:ltr">export OBS_HOME="$HOME/obs"</p>
+<p style="Normal" xid="175" props="text-align:left; dom-dir:ltr">export PATH="$DEV_HOME/bin:$PATH"</p>
+<p style="Normal" xid="176" props="text-align:left; dom-dir:ltr">export PATH="/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"</p>
+<p style="Normal" xid="177" props="text-align:left; dom-dir:ltr">export PATH="$HOME/.local/bin:$PATH"</p>
+<p style="Normal" xid="178"><c></c></p>
+<p style="Normal" xid="179" props="text-align:left; dom-dir:ltr"># Sourced environment for openSUSEâs build tools if installed</p>
+<p style="Normal" xid="180" props="text-align:left; dom-dir:ltr">if [ -f /etc/profile.d/obs.sh ]; then</p>
+<p style="Normal" xid="181" props="text-align:left; dom-dir:ltr">  source /etc/profile.d/obs.sh</p>
+<p style="Normal" xid="182" props="text-align:left; dom-dir:ltr">fi</p>
+<p style="Normal" xid="183"><c></c></p>
+<p style="Normal" xid="184" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="185" props="text-align:left; dom-dir:ltr"># JAVA / ANDROID DEVELOPMENT</p>
+<p style="Normal" xid="186" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="187" props="text-align:left; dom-dir:ltr">export JAVA_HOME=/usr/lib64/jvm/java-21-openjdk</p>
+<p style="Normal" xid="188" props="text-align:left; dom-dir:ltr">export PATH=$JAVA_HOME/bin:$PATH</p>
+<p style="Normal" xid="189"><c></c></p>
+<p style="Normal" xid="190"><c></c></p>
+<p style="Normal" xid="191" props="text-align:left; dom-dir:ltr">export ANDROID_HOME="$HOME/Android/Sdk"</p>
+<p style="Normal" xid="192" props="text-align:left; dom-dir:ltr">export ANDROID_SDK_ROOT="$ANDROID_HOME"</p>
+<p style="Normal" xid="193" props="text-align:left; dom-dir:ltr">export PATH="$ANDROID_HOME/emulator:$ANDROID_HOME/tools:$ANDROID_HOME/tools/bin:$ANDROID_HOME/platform-tools:$PATH"</p>
+<p style="Normal" xid="194"><c></c></p>
+<p style="Normal" xid="195" props="text-align:left; dom-dir:ltr">export GRADLE_HOME="$HOME/.gradle"</p>
+<p style="Normal" xid="196" props="text-align:left; dom-dir:ltr">export PATH="$GRADLE_HOME/bin:$PATH"</p>
+<p style="Normal" xid="197"><c></c></p>
+<p style="Normal" xid="198" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="199" props="text-align:left; dom-dir:ltr"># DEVELOPMENT ENVIRONMENTS</p>
+<p style="Normal" xid="200" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="201"><c></c></p>
+<p style="Normal" xid="202" props="text-align:left; dom-dir:ltr"># Python</p>
+<p style="Normal" xid="203"><c></c></p>
+<p style="Normal" xid="204" props="text-align:left; dom-dir:ltr"># Node.js (via nvm)</p>
+<p style="Normal" xid="205" props="text-align:left; dom-dir:ltr">export NVM_DIR="$HOME/.nvm"</p>
+<p style="Normal" xid="206" props="text-align:left; dom-dir:ltr">[ -s "$NVM_DIR/nvm.sh" ] &amp;&amp; source "$NVM_DIR/nvm.sh"</p>
+<p style="Normal" xid="207"><c></c></p>
+<p style="Normal" xid="208" props="text-align:left; dom-dir:ltr"># Go</p>
+<p style="Normal" xid="209" props="text-align:left; dom-dir:ltr">export GOPATH="$HOME/go"</p>
+<p style="Normal" xid="210" props="text-align:left; dom-dir:ltr">export PATH="$GOPATH/bin:$PATH"</p>
+<p style="Normal" xid="211"><c></c></p>
+<p style="Normal" xid="212" props="text-align:left; dom-dir:ltr"># Rust</p>
+<p style="Normal" xid="213" props="text-align:left; dom-dir:ltr">export CARGO_HOME="$HOME/.cargo"</p>
+<p style="Normal" xid="214" props="text-align:left; dom-dir:ltr">export PATH="$CARGO_HOME/bin:$PATH"</p>
+<p style="Normal" xid="215"><c></c></p>
+<p style="Normal" xid="216" props="text-align:left; dom-dir:ltr"># Dart </p>
+<p style="Normal" xid="217" props="text-align:left; dom-dir:ltr">export PATH="$PATH":"$HOME/.pub-cache/bin"</p>
+<p style="Normal" xid="218" props="text-align:left; dom-dir:ltr"># Swift</p>
+<p style="Normal" xid="219" props="text-align:left; dom-dir:ltr"># source "$HOME/.local/share/swiftly/env.sh"</p>
+<p style="Normal" xid="220"><c></c></p>
+<p style="Normal" xid="221" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="222" props="text-align:left; dom-dir:ltr"># DOOM EMACS</p>
+<p style="Normal" xid="223" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="224" props="text-align:left; dom-dir:ltr">export DOOMDIR="$HOME/.config/doom"</p>
+<p style="Normal" xid="225" props="text-align:left; dom-dir:ltr">export PATH="$HOME/.emacs.d/bin:$PATH"</p>
+<p style="Normal" xid="226"><c></c></p>
+<p style="Normal" xid="227" props="text-align:left; dom-dir:ltr">alias emd='emacs --daemon'</p>
+<p style="Normal" xid="228" props="text-align:left; dom-dir:ltr">alias emc='emacsclient -c'</p>
+<p style="Normal" xid="229" props="text-align:left; dom-dir:ltr">alias emt='emacsclient -t'</p>
+<p style="Normal" xid="230" props="text-align:left; dom-dir:ltr">alias edoomsync='doom sync &amp;&amp; doom build'</p>
+<p style="Normal" xid="231" props="text-align:left; dom-dir:ltr">alias edoomdoctor='doom doctor'</p>
+<p style="Normal" xid="232"><c></c></p>
+<p style="Normal" xid="233" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="234" props="text-align:left; dom-dir:ltr"># GIT ALIASES</p>
+<p style="Normal" xid="235" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="236" props="text-align:left; dom-dir:ltr">alias gs='git status'</p>
+<p style="Normal" xid="237" props="text-align:left; dom-dir:ltr">alias ga='git add'</p>
+<p style="Normal" xid="238" props="text-align:left; dom-dir:ltr">alias gc='git commit'</p>
+<p style="Normal" xid="239" props="text-align:left; dom-dir:ltr">alias gp='git push'</p>
+<p style="Normal" xid="240" props="text-align:left; dom-dir:ltr">alias gl='git log --oneline --graph --decorate'</p>
+<p style="Normal" xid="241"><c></c></p>
+<p style="Normal" xid="242" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="243" props="text-align:left; dom-dir:ltr"># SHELL PROMPT</p>
+<p style="Normal" xid="244" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="245" props="text-align:left; dom-dir:ltr">autoload -Uz vcs_info</p>
+<p style="Normal" xid="246" props="text-align:left; dom-dir:ltr">precmd() { vcs_info }</p>
+<p style="Normal" xid="247" props="text-align:left; dom-dir:ltr">setopt prompt_subst</p>
+<p style="Normal" xid="248" props="text-align:left; dom-dir:ltr">PROMPT='%F{cyan}%n@%m%f:%F{yellow}%~%f ${vcs_info_msg_0_}%# '</p>
+<p style="Normal" xid="249" props="text-align:left; dom-dir:ltr">zstyle ':vcs_info:git:*' formats '(%b)'</p>
+<p style="Normal" xid="250"><c></c></p>
+<p style="Normal" xid="251" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="252" props="text-align:left; dom-dir:ltr"># UTILITIES &amp; ALIASES</p>
+<p style="Normal" xid="253" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="254"><c></c></p>
+<p style="Normal" xid="255" props="text-align:left; dom-dir:ltr"># Basic listings</p>
+<p style="Normal" xid="256" props="text-align:left; dom-dir:ltr">alias ls='eza --group-directories-first'</p>
+<p style="Normal" xid="257" props="text-align:left; dom-dir:ltr">alias la='eza -a --group-directories-first'</p>
+<p style="Normal" xid="258" props="text-align:left; dom-dir:ltr">alias lh='eza -lh --group-directories-first'</p>
+<p style="Normal" xid="259" props="text-align:left; dom-dir:ltr">alias lt='eza -lt --group-directories-first'          # sort by time</p>
+<p style="Normal" xid="260" props="text-align:left; dom-dir:ltr">alias lS='eza -lh --sort=size --group-directories-first' # sort by size</p>
+<p style="Normal" xid="261" props="text-align:left; dom-dir:ltr">alias lR='eza -R --group-directories-first'          # recursive</p>
+<p style="Normal" xid="262"><c></c></p>
+<p style="Normal" xid="263" props="text-align:left; dom-dir:ltr"># Tree and git</p>
+<p style="Normal" xid="264" props="text-align:left; dom-dir:ltr">alias lT='eza -lh --tree --level=2 --group-directories-first'  # tree view</p>
+<p style="Normal" xid="265" props="text-align:left; dom-dir:ltr">alias lg='eza -l --git --group-directories-first'              # show git status</p>
+<p style="Normal" xid="266"><c></c></p>
+<p style="Normal" xid="267"><c></c></p>
+<p style="Normal" xid="268" props="text-align:left; dom-dir:ltr">alias '..'='cd ..'</p>
+<p style="Normal" xid="269" props="text-align:left; dom-dir:ltr">alias '...'='cd ../../'</p>
+<p style="Normal" xid="270"><c></c></p>
+<p style="Normal" xid="271" props="text-align:left; dom-dir:ltr">alias proj='cd ~/Projects'</p>
+<p style="Normal" xid="272" props="text-align:left; dom-dir:ltr">alias tree='eza --tree --level=2 --icons --header'</p>
+<p style="Normal" xid="273"><c></c></p>
+<p style="Normal" xid="274"><c></c></p>
+<p style="Normal" xid="275" props="text-align:left; dom-dir:ltr"># Quickly activate Python virtualenvs</p>
+<p style="Normal" xid="276" props="text-align:left; dom-dir:ltr">alias venv='source .venv/bin/activate'</p>
+<p style="Normal" xid="277"><c></c></p>
+<p style="Normal" xid="278" props="text-align:left; dom-dir:ltr"># Clean up Docker stuff</p>
+<p style="Normal" xid="279" props="text-align:left; dom-dir:ltr">alias dclean='docker system prune -af'</p>
+<p style="Normal" xid="280"><c></c></p>
+<p style="Normal" xid="281" props="text-align:left; dom-dir:ltr"># Update packages</p>
+<p style="Normal" xid="282" props="text-align:left; dom-dir:ltr">alias zypdup='sudo zypper dup'</p>
+<p style="Normal" xid="283" props="text-align:left; dom-dir:ltr">alias zypup='sudo zypper up'</p>
+<p style="Normal" xid="284"><c></c></p>
+<p style="Normal" xid="285" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="286" props="text-align:left; dom-dir:ltr"># ANDROID SHORTCUTS</p>
+<p style="Normal" xid="287" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="288" props="text-align:left; dom-dir:ltr">alias emu='emulator -avd Pixel_6_API_34'</p>
+<p style="Normal" xid="289" props="text-align:left; dom-dir:ltr">alias gradlew='./gradlew'</p>
+<p style="Normal" xid="290" props="text-align:left; dom-dir:ltr">alias gradleclean='./gradlew clean build'</p>
+<p style="Normal" xid="291" props="text-align:left; dom-dir:ltr">alias devices='adb devices'</p>
+<p style="Normal" xid="292" props="text-align:left; dom-dir:ltr">alias vite-create="bun create vite"</p>
+<p style="Normal" xid="293"><c></c></p>
+<p style="Normal" xid="294" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="295" props="text-align:left; dom-dir:ltr"># CUSTOM / OTHER</p>
+<p style="Normal" xid="296" props="text-align:left; dom-dir:ltr"># ââââââââââââââââââââââââââââââââââââââââââââââ</p>
+<p style="Normal" xid="297" props="text-align:left; dom-dir:ltr">alias lazyvim='NVIM_APPNAME=lazyvim nvim'</p>
+<p style="Normal" xid="298"><c></c></p>
+<p style="Normal" xid="299" props="text-align:left; dom-dir:ltr"># &gt;&gt;&gt; conda initialize &gt;&gt;&gt;</p>
+<p style="Normal" xid="300" props="text-align:left; dom-dir:ltr"># !! Contents within this block are managed by 'conda init' !!</p>
+<p style="Normal" xid="301" props="text-align:left; dom-dir:ltr"># __conda_setup="$('/home/madhanraj-official/anaconda3/bin/conda' 'shell.zsh' 'hook' 2&gt; /dev/null)"</p>
+<p style="Normal" xid="302" props="text-align:left; dom-dir:ltr"># if [ $? -eq 0 ]; then</p>
+<p style="Normal" xid="303" props="text-align:left; dom-dir:ltr">    # eval "$__conda_setup"</p>
+<p style="Normal" xid="304" props="text-align:left; dom-dir:ltr"># else</p>
+<p style="Normal" xid="305" props="text-align:left; dom-dir:ltr">    # if [ -f "/home/madhanraj-official/anaconda3/etc/profile.d/conda.sh" ]; then</p>
+<p style="Normal" xid="306" props="text-align:left; dom-dir:ltr">        # . "/home/madhanraj-official/anaconda3/etc/profile.d/conda.sh"</p>
+<p style="Normal" xid="307" props="text-align:left; dom-dir:ltr">    # else</p>
+<p style="Normal" xid="308" props="text-align:left; dom-dir:ltr">export CONDA_PATH="/opt/anaconda/bin"</p>
+<p style="Normal" xid="309" props="text-align:left; dom-dir:ltr">    # fi</p>
+<p style="Normal" xid="310" props="text-align:left; dom-dir:ltr"># fi</p>
+<p style="Normal" xid="311" props="text-align:left; dom-dir:ltr"># unset __conda_setup</p>
+<p style="Normal" xid="312" props="text-align:left; dom-dir:ltr"># &lt;&lt;&lt; conda initialize &lt;&lt;&lt;</p>
+<p style="Normal" xid="313"><c></c></p>
+<p style="Normal" xid="314" props="text-align:left; dom-dir:ltr">eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"</p>
+<p style="Normal" xid="315" props="text-align:left; dom-dir:ltr">eval "$(flutter bash-completion)"</p>
+<p style="Normal" xid="316"><c></c></p>
+<p style="Normal" xid="317" props="text-align:left; dom-dir:ltr">alias usbt="sudo modprobe rndis_host  \ sudo modprobe cdc_ether  \ sudo modprobe usbnet"</p>
+<p style="Normal" xid="318"><c></c></p>
+<p style="Normal" xid="319"><c></c></p>
+<p style="Normal" xid="320" props="text-align:left; dom-dir:ltr">export PATH="$HOME/.dotnet/tools:$PATH"</p>
+<p style="Normal" xid="321" props="text-align:left; dom-dir:ltr">export PATH="$HOME/.config/emacs/bin/:$PATH"</p>
+<p style="Normal" xid="322" props="text-align:left; dom-dir:ltr">export PATH="$HOME/.nix-profile/bin/:$PATH"</p>
+<p style="Normal" xid="323" props="text-align:left; dom-dir:ltr">export PATH="$HOME/.cache/.bun/bin:$PATH"</p>
+<p style="Normal" xid="324" props="text-align:left; dom-dir:ltr">export PATH="$HOME/.bun/bin:$PATH"</p>
+<p style="Normal" xid="325" props="text-align:left; dom-dir:ltr">export PATH="$HOME/.local/share/nvim/mason/bin/:$PATH"</p>
+<p style="Normal" xid="326" props="text-align:left; dom-dir:ltr">export PATH="$PATH:$(go env GOPATH)/bin"</p>
+<p style="Normal" xid="327" props="text-align:left; dom-dir:ltr">export PATH="$PATH:$HOME/.local/share/JetBrains/Toolbox/scripts"</p>
+<p style="Normal" xid="328" props="text-align:left; dom-dir:ltr">alias jj=" jj --color=auto"</p>
+<p style="Normal" xid="329" props="text-align:left; dom-dir:ltr">export $EDITOR="nvim"</p>
+<p style="Normal" xid="330" props="text-align:left; dom-dir:ltr">eval "$(direnv hook zsh)"</p>
+<p style="Normal" xid="331"><c></c></p>
+<p style="Normal" xid="332" props="text-align:left; dom-dir:ltr"># if [ -e /home/madhanraj-official/.nix-profile/etc/profile.d/nix.sh ]; then . /home/madhanraj-official/.nix-profile/etc/profile.d/nix.sh; fi # added by Nix installer</p>
+<p style="Normal" xid="333" props="text-align:left; dom-dir:ltr"> # . ~/.nix-profile/etc/profile.d/nix.sh</p>
+<p style="Normal" xid="334" props="text-align:left; dom-dir:ltr">eval "$(mise activate zsh --shims)"</p>
+<p style="Normal" xid="335" props="text-align:left; dom-dir:ltr">eval "$(mise activate zsh)"</p>
+<p style="Normal" xid="336" props="text-align:left; dom-dir:ltr">eval "$(mise completion zsh)"</p>
+<p style="Normal" xid="337"><c></c></p>
+<p style="Normal" xid="338" props="text-align:left; dom-dir:ltr">alias pya="eval \"\$(poetry env activate)\""</p>
+<p style="Normal" xid="339"><c></c></p>
+<p style="Normal" xid="340" props="text-align:left; dom-dir:ltr">fpath+=~/.zfunc; autoload -Uz compinit; compinit</p>
+<p style="Normal" xid="341"><c></c></p>
+<p style="Normal" xid="342" props="text-align:left; dom-dir:ltr">export CHROME_EXECUTABLE="/var/lib/snapd/snap/bin/chromium"</p>
+<p style="Normal" xid="343" props="text-align:left; dom-dir:ltr">export KUBECONFIG=~/.kube/config</p>
+<p style="Normal" xid="344"><c></c></p>
+<p style="Normal" xid="345"><c></c></p>
+<p style="Normal" xid="346" props="text-align:left; dom-dir:ltr"># alias kubectl="microk8s kubectl"</p>
+<p style="Normal" xid="347" props="text-align:left; dom-dir:ltr"># alias helm="microk8s helm"</p>
+<p style="Normal" xid="348" props="text-align:left; dom-dir:ltr"># alias helm3="microk8s helm3"</p>
+<p style="Normal" xid="349" props="text-align:left; dom-dir:ltr"># alias kubeserve="kubetail serve --kubeconfig .kube/microk8s.yaml   --port 7474 --host 127.0.0.1"</p>
+<p style="Normal" xid="350" props="text-align:left; dom-dir:ltr">alias astronvim='NVIM_APPNAME=astronvim nvim'</p>
+<p style="Normal" xid="351" props="text-align:left; dom-dir:ltr">alias nvchad='NVIM_APPNAME=nvchad nvim'</p>
+<p style="Normal" xid="352" props="text-align:left; dom-dir:ltr">alias myvim='NVIM_APPNAME=myvim nvim'</p>
+<p style="Normal" xid="353" props="text-align:left; dom-dir:ltr">alias google-chrome="chromium"</p>
+<p style="Normal" xid="354"><c></c></p>
+<p style="Normal" xid="355"><c></c></p>
+<p style="Normal" xid="356" props="text-align:left; dom-dir:ltr">export PATH="/home/madhanraj-official/Apps/llama:$PATH"</p>
+<p style="Normal" xid="357" props="text-align:left; dom-dir:ltr">export PATH="/home/madhanraj-official/Apps:$PATH"</p>
+<p style="Normal" xid="358" props="text-align:left; dom-dir:ltr">alias ani="ani-cli --dub"</p>
+<p style="Normal" xid="359" props="text-align:left; dom-dir:ltr">alias xcode="xtool"</p>
+<p style="Normal" xid="360" props="text-align:left; dom-dir:ltr">alias ":m"="mkdir"</p>
+<p style="Normal" xid="361" props="text-align:left; dom-dir:ltr">alias posting="posting --collection"</p>
+<p style="Normal" xid="362" props="text-align:left; dom-dir:ltr">alias llama-chat-server="llama-server -hf Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:Q8_0  --port 8011"</p>
+<p style="Normal" xid="363" props="text-align:left; dom-dir:ltr">alias llama-vim-server="llama-server  --fim-qwen-1.5b-default"</p>
+<p style="Normal" xid="364" props="text-align:left; dom-dir:ltr">alias "hyperfine-json"="hyperfine --warmup 5 --min-runs 50 --shell=none --output=pipe --time-unit millisecond --export-json"</p>
+<p style="Normal" xid="365" props="text-align:left; dom-dir:ltr">alias "hyperfine-md"="hyperfine --warmup 5 --min-runs 50 --shell=none --output=pipe --time-unit millisecond --export-markdown"</p>
+<p style="Normal" xid="366" props="text-align:left; dom-dir:ltr">alias "hyperfine"="hyperfine --warmup 5 --min-runs 50 --shell=none --output=pipe --time-unit millisecond"</p>
+<p style="Normal" xid="367" props="text-align:left; dom-dir:ltr">eval "$(starship init zsh)"</p>
+<p style="Normal" xid="368"><c></c></p>
+<p style="Normal" xid="369"><c></c></p>
+<p style="Normal" xid="370"><c></c></p>
+<p style="Normal" xid="371"><c></c></p>
+<p style="Normal" xid="372"><c></c></p>
+<p style="Normal" xid="373" props="text-align:left; dom-dir:ltr">alias -- ..='cd ..'</p>
+<p style="Normal" xid="374" props="text-align:left; dom-dir:ltr">alias -- ...='cd ../..'</p>
+<p style="Normal" xid="375" props="text-align:left; dom-dir:ltr">alias -- ....='cd ../../..'</p>
+<p style="Normal" xid="376" props="text-align:left; dom-dir:ltr">alias -- .....='cd ../../../..'</p>
+<p style="Normal" xid="377" props="text-align:left; dom-dir:ltr">alias -- c=clear</p>
+<p style="Normal" xid="378" props="text-align:left; dom-dir:ltr">alias -- cat='bat --paging=never'</p>
+<p style="Normal" xid="379" props="text-align:left; dom-dir:ltr">alias -- catp=bat</p>
+<p style="Normal" xid="380" props="text-align:left; dom-dir:ltr"># alias -- cd=z</p>
+<p style="Normal" xid="381" props="text-align:left; dom-dir:ltr"># alias -- cdi=zi</p>
+<p style="Normal" xid="382" props="text-align:left; dom-dir:ltr">alias -- cg=cargo</p>
+<p style="Normal" xid="383" props="text-align:left; dom-dir:ltr">alias -- cgb='cargo build'</p>
+<p style="Normal" xid="384" props="text-align:left; dom-dir:ltr">alias -- cgc='cargo check'</p>
+<p style="Normal" xid="385" props="text-align:left; dom-dir:ltr">alias -- cgr='cargo run'</p>
+<p style="Normal" xid="386" props="text-align:left; dom-dir:ltr">alias -- cgt='cargo test'</p>
+<p style="Normal" xid="387" props="text-align:left; dom-dir:ltr">alias -- cl=clear</p>
+<p style="Normal" xid="388" props="text-align:left; dom-dir:ltr">alias -- cp='cp -iv'</p>
+<p style="Normal" xid="389" props="text-align:left; dom-dir:ltr">alias -- d=docker</p>
+<p style="Normal" xid="390" props="text-align:left; dom-dir:ltr">alias -- dc='docker compose'</p>
+<p style="Normal" xid="391" props="text-align:left; dom-dir:ltr">alias -- dcd='docker compose down'</p>
+<p style="Normal" xid="392" props="text-align:left; dom-dir:ltr">alias -- dcl='docker compose logs -f'</p>
+<p style="Normal" xid="393" props="text-align:left; dom-dir:ltr">alias -- dcu='docker compose up -d'</p>
+<p style="Normal" xid="394" props="text-align:left; dom-dir:ltr">alias -- dexec='docker exec -it'</p>
+<p style="Normal" xid="395" props="text-align:left; dom-dir:ltr">alias -- df=duf</p>
+<p style="Normal" xid="396" props="text-align:left; dom-dir:ltr">alias -- dimg='docker images'</p>
+<p style="Normal" xid="397" props="text-align:left; dom-dir:ltr">alias -- dlogs='docker logs -f'</p>
+<p style="Normal" xid="398" props="text-align:left; dom-dir:ltr">alias -- dps='docker ps'</p>
+<p style="Normal" xid="399" props="text-align:left; dom-dir:ltr">alias -- dpsa='docker ps -a'</p>
+<p style="Normal" xid="400" props="text-align:left; dom-dir:ltr">alias -- du=dust</p>
+<p style="Normal" xid="401" props="text-align:left; dom-dir:ltr">alias -- find=fd</p>
+<p style="Normal" xid="402" props="text-align:left; dom-dir:ltr">alias -- g=git</p>
+<p style="Normal" xid="403" props="text-align:left; dom-dir:ltr">alias -- ga='git add'</p>
+<p style="Normal" xid="404" props="text-align:left; dom-dir:ltr">alias -- gaa='git add .'</p>
+<p style="Normal" xid="405" props="text-align:left; dom-dir:ltr">alias -- gb='git branch'</p>
+<p style="Normal" xid="406" props="text-align:left; dom-dir:ltr">alias -- gc='git commit -m'</p>
+<p style="Normal" xid="407" props="text-align:left; dom-dir:ltr">alias -- gcb='git checkout -b'</p>
+<p style="Normal" xid="408" props="text-align:left; dom-dir:ltr">alias -- gco='git checkout'</p>
+<p style="Normal" xid="409" props="text-align:left; dom-dir:ltr">alias -- gd='git diff'</p>
+<p style="Normal" xid="410" props="text-align:left; dom-dir:ltr">alias -- gob='go build'</p>
+<p style="Normal" xid="411" props="text-align:left; dom-dir:ltr">alias -- gor='go run .'</p>
+<p style="Normal" xid="412" props="text-align:left; dom-dir:ltr">alias -- gpl='git pull'</p>
+<p style="Normal" xid="413" props="text-align:left; dom-dir:ltr">alias -- gps='git push'</p>
+<p style="Normal" xid="414" props="text-align:left; dom-dir:ltr">alias -- grb='git rebase'</p>
+<p style="Normal" xid="415" props="text-align:left; dom-dir:ltr">alias -- grep=rg</p>
+<p style="Normal" xid="416" props="text-align:left; dom-dir:ltr">alias -- gs='git status'</p>
+<p style="Normal" xid="417" props="text-align:left; dom-dir:ltr">alias -- gst='git stash'</p>
+<p style="Normal" xid="418" props="text-align:left; dom-dir:ltr">alias -- gstp='git stash pop'</p>
+<p style="Normal" xid="419" props="text-align:left; dom-dir:ltr">alias -- h=history</p>
+<p style="Normal" xid="420" props="text-align:left; dom-dir:ltr">alias -- htop=btop</p>
+<p style="Normal" xid="421" props="text-align:left; dom-dir:ltr">alias -- k=kubectl</p>
+<p style="Normal" xid="422" props="text-align:left; dom-dir:ltr">alias -- k9=k9s</p>
+<p style="Normal" xid="423" props="text-align:left; dom-dir:ltr">alias -- kgd='kubectl get deployments'</p>
+<p style="Normal" xid="424" props="text-align:left; dom-dir:ltr">alias -- kgn='kubectl get nodes'</p>
+<p style="Normal" xid="425" props="text-align:left; dom-dir:ltr">alias -- kgp='kubectl get pods'</p>
+<p style="Normal" xid="426" props="text-align:left; dom-dir:ltr">alias -- kgs='kubectl get services'</p>
+<p style="Normal" xid="427" props="text-align:left; dom-dir:ltr">alias -- kl='kubectl logs -f'</p>
+<p style="Normal" xid="428" props="text-align:left; dom-dir:ltr">alias -- kx='kubectl exec -it'</p>
+<p style="Normal" xid="429" props="text-align:left; dom-dir:ltr">alias -- la='eza -a --icons'</p>
+<p style="Normal" xid="430" props="text-align:left; dom-dir:ltr">alias -- ld=lazydocker</p>
+<p style="Normal" xid="431" props="text-align:left; dom-dir:ltr">alias -- lg=lazygit</p>
+<p style="Normal" xid="432" props="text-align:left; dom-dir:ltr">alias -- ll='eza -la --icons --git'</p>
+<p style="Normal" xid="433" props="text-align:left; dom-dir:ltr">alias -- ls='eza --icons'</p>
+<p style="Normal" xid="434" props="text-align:left; dom-dir:ltr">alias -- lt='eza --tree --level=2 --icons'</p>
+<p style="Normal" xid="435" props="text-align:left; dom-dir:ltr">alias -- mkdir='mkdir -pv'</p>
+<p style="Normal" xid="436" props="text-align:left; dom-dir:ltr">alias -- mv='mv -iv'</p>
+<p style="Normal" xid="437" props="text-align:left; dom-dir:ltr">alias -- nb='npm run build'</p>
+<p style="Normal" xid="438" props="text-align:left; dom-dir:ltr">alias -- nfc='nix flake check'</p>
+<p style="Normal" xid="439" props="text-align:left; dom-dir:ltr">alias -- nfs='nix search nixpkgs'</p>
+<p style="Normal" xid="440" props="text-align:left; dom-dir:ltr">alias -- nfu='nix flake update'</p>
+<p style="Normal" xid="441" props="text-align:left; dom-dir:ltr">alias -- nhboot='nh os boot .'</p>
+<p style="Normal" xid="442" props="text-align:left; dom-dir:ltr">alias -- nhclean='nh clean all'</p>
+<p style="Normal" xid="443" props="text-align:left; dom-dir:ltr">alias -- nhos='nh os switch .'</p>
+<p style="Normal" xid="444" props="text-align:left; dom-dir:ltr">alias -- ni='npm install'</p>
+<p style="Normal" xid="445" props="text-align:left; dom-dir:ltr">alias -- nid='npm install -D'</p>
+<p style="Normal" xid="446" props="text-align:left; dom-dir:ltr">alias -- nob='sudo nixos-rebuild build --flake .'</p>
+<p style="Normal" xid="447" props="text-align:left; dom-dir:ltr">alias -- nos='sudo nixos-rebuild switch --flake .'</p>
+<p style="Normal" xid="448" props="text-align:left; dom-dir:ltr">alias -- nosh='sudo nixos-rebuild switch --flake .#$(hostname)'</p>
+<p style="Normal" xid="449" props="text-align:left; dom-dir:ltr">alias -- not='sudo nixos-rebuild test --flake .'</p>
+<p style="Normal" xid="450" props="text-align:left; dom-dir:ltr">alias -- ns='npm start'</p>
+<p style="Normal" xid="451" props="text-align:left; dom-dir:ltr">alias -- nt='npm test'</p>
+<p style="Normal" xid="452" props="text-align:left; dom-dir:ltr">alias -- nxd='nix develop'</p>
+<p style="Normal" xid="453" props="text-align:left; dom-dir:ltr">alias -- nxp='nix-shell -p'</p>
+<p style="Normal" xid="454" props="text-align:left; dom-dir:ltr">alias -- nxr='nix run nixpkgs#'</p>
+<p style="Normal" xid="455" props="text-align:left; dom-dir:ltr">alias -- pipin='pip install'</p>
+<p style="Normal" xid="456" props="text-align:left; dom-dir:ltr">alias -- pipun='pip uninstall'</p>
+<p style="Normal" xid="457" props="text-align:left; dom-dir:ltr">alias -- pn=pnpm</p>
+<p style="Normal" xid="458" props="text-align:left; dom-dir:ltr">alias -- pnd='pnpm dev'</p>
+<p style="Normal" xid="459" props="text-align:left; dom-dir:ltr">alias -- pni='pnpm install'</p>
+<p style="Normal" xid="460" props="text-align:left; dom-dir:ltr">alias -- ps=procs</p>
+<p style="Normal" xid="461" props="text-align:left; dom-dir:ltr">alias -- py=python3</p>
+<p style="Normal" xid="462" props="text-align:left; dom-dir:ltr">alias -- rm='rm -iv'</p>
+<p style="Normal" xid="463" props="text-align:left; dom-dir:ltr">alias -- sed=sd</p>
+<p style="Normal" xid="464" props="text-align:left; dom-dir:ltr">alias -- top=btop</p>
+<p style="Normal" xid="465" props="text-align:left; dom-dir:ltr">alias -- tree='eza --tree --icons'</p>
+<p style="Normal" xid="466"></p>
+</section>
+</abiword>

@@ -1,0 +1,60 @@
+// ============================================================
+// NIRI AUTOSTART
+// ============================================================
+
+
+// ------------------------------------------------------------
+// KEYBOARD / DESKTOP SOUNDS
+// ------------------------------------------------------------
+
+spawn-at-startup
+    "wayvibes"
+    "/home/madhanraj-official/Music/soundpacks/Razer Green (Blackwidow Elite) - Akira"
+
+
+// ------------------------------------------------------------
+// POLKIT
+// ------------------------------------------------------------
+
+spawn-at-startup "polkit-gnome-authentication-agent-1"
+
+
+// ------------------------------------------------------------
+// SYSTEM / SESSION
+// ------------------------------------------------------------
+
+spawn-at-startup "hyprsunset"
+
+spawn-at-startup "noctalia"
+
+spawn-at-startup "/usr/lib/kdeconnectd"
+
+
+// ------------------------------------------------------------
+// USER STARTUP SCRIPT
+// ------------------------------------------------------------
+
+spawn-at-startup
+    "/home/madhanraj-official/.config/hypr/scripts/startup.sh"
+
+
+// ------------------------------------------------------------
+// RANDOM WALLPAPER
+// ------------------------------------------------------------
+
+spawn-at-startup
+    "sh"
+    "-c"
+    "while true; do sleep 10; noctalia msg wallpaper-random; done"
+
+
+// ------------------------------------------------------------
+// DARK GTK/GNOME APPLICATION THEME
+// ------------------------------------------------------------
+
+spawn-at-startup
+    "gsettings"
+    "set"
+    "org.gnome.desktop.interface"
+    "color-scheme"
+    "prefer-dark"

@@ -1,0 +1,32 @@
+# XDG user directories
+
+XDG_DESKTOP_DIR="$HOME/Desktop"
+XDG_DOWNLOAD_DIR="$HOME/Downloads"
+XDG_TEMPLATES_DIR="$HOME/Templates"
+XDG_PUBLICSHARE_DIR="$HOME/Public"
+XDG_DOCUMENTS_DIR="$HOME/Documents"
+XDG_MUSIC_DIR="$HOME/Music"
+XDG_PICTURES_DIR="$HOME/Pictures"
+XDG_VIDEOS_DIR="$HOME/Videos"
+
+# Development
+XDG_PROJECTS_DIR="$HOME/Projects"
+XDG_DEV_DIR="$HOME/Dev"
+XDG_CODE_DIR="$HOME/Code"
+
+# Personal data
+XDG_NOTES_DIR="$HOME/Notes"
+XDG_BOOKS_DIR="$HOME/Books"
+
+# Media
+XDG_WALLPAPERS_DIR="$HOME/Pictures/Wallpapers"
+XDG_SCREENSHOTS_DIR="$HOME/Pictures/Screenshots"
+XDG_RECORDINGS_DIR="$HOME/Videos/Recordings"
+
+# Virtual machines / containers
+XDG_VMS_DIR="$HOME/VMs"
+XDG_CONTAINERS_DIR="$HOME/Containers"
+
+# Archives / temporary files
+XDG_ARCHIVE_DIR="$HOME/Archives"
+XDG_TEMP_DIR="$HOME/.local/tmp"

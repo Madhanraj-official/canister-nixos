@@ -1,0 +1,89 @@
+╭─ ⏸ nixos-system-veyronix-Canister-Linux-development-x86_64
+│  ├─ ⏸ system-path
+│  │  ├─ ✗ conan-2.32.0  failed
+│  │  ├─ ✗ legba-0.11.0  failed
+│  │  ├─ ✗ iredis-1.16.1  failed
+│  │  ├─ ✗ papers-51.1  failed
+│  │  ├─ ✗ oci-cli-3.99.1  failed
+│  │  ├─ ✗ solaar-1.1.20  dependency failed
+│  │  │  ╰─ ✗ python3.14-hid-parser-0.1.0  failed
+│  │  ╰─ ✗ kmon-1.7.1  failed
+│  ╰─ ⏸ etc
+│     ╰─ ⏸ system-units
+│        ╰─ ⏸ unit-home-manager-madhanraj-x2dofficial.service
+│           ╰─ ⏸ home-manager-generation
+│              ╰─ ⏸ home-manager-path
+│                 ├─ ✗ aider-chat-playwright-browser-help-bedrock-0.86.1  failed
+│                 ├─ ✗ netlify-cli-23.15.0  failed
+│                 ├─ ✗ opencode-desktop-2.6.7  failed
+│                 ├─ ✗ sentry-cli-2.58.2  failed
+│                 ├─ ✗ proton-vpn-4.22.0  failed
+│                 ├─ ✗ gnome-builder-50.0  failed
+│                 ├─ ✗ contrast-0.0.11  failed
+│                 ├─ ✗ davinci-resolve-21.2.2  dependency failed
+│                 │  ╰─ ✗ davinci-resolve-21.2.2  failed
+│                 ╰─ ✗ ladybird-0-unstable-2026-11-01  failed
+
+gnome-builder> [543/1602] Compiling C object src/libide/foundry/libide-foundry-50.a.p/ide-pipeline-stage-transfer.c.o
+gnome-builder> [544/1602] Compiling C object src/libide/foundry/libide-foundry-50.a.p/ide-pipeline-stage-command.c.o
+╭─ ⏸ nixos-system-veyronix-Canister-Linux-development-x86_64
+│  ├─ ⏸ etc
+│  │  ╰─ ⏸ system-units
+│  │     ╰─ ⏸ unit-home-manager-madhanraj-x2dofficial.service
+│  │        ╰─ ⏸ home-manager-generation
+│  │           ╰─ ⏸ home-manager-path
+│  │              ├─ ✗ aider-chat-playwright-browser-help-bedrock-0.86.1  failed
+│  │              ├─ ✗ caelestia-shell-1.0.0  dependency failed
+│  │              │  ╰─ ✗ quickshell-wrapped-0.3.2  dependency failed
+│  │              │     ├─ ✗ caelestia-lib-0.0.1  failed
+│  │              │     ╰─ ✗ quickshell-0.3.2  failed
+│  │              ├─ ✗ cursor-3.27.22  failed
+│  │              ├─ ✗ drawio-32.6.10  dependency failed
+│  │              │  ╰─ ✗ npm-lockfile-fix-0.1.1  failed
+│  │              ├─ ✗ netlify-cli-23.15.0  failed
+│  │              ├─ ✗ opencode-desktop-2.6.7  failed
+│  │              ├─ ✗ sentry-cli-2.58.2  failed
+│  │              ├─ ✗ proton-vpn-4.22.0  failed
+│  │              ├─ ✗ contrast-0.0.11  failed
+│  │              ╰─ ⏵ inkscape-1.4.4        ─────────╺━━━╸──────────────  (buildPhase)  ⏱ 3m29s  (blocks 2)
+│  ╰─ ⏸ system-path
+│     ├─ ✗ python3.14-semgrep-1.180.0  failed
+│     ├─ ✗ ranger-1.9.4-unstable-2026-11-26  failed
+│     ├─ ✗ papers-51.1  failed
+wasmtime
+
+
+│  │  ├─ ✗ python3.14-semgrep-1.180.0  failed
+│  │  ├─ ✗ papers-51.1  failed
+│  │  ╰─ ✗ solaar-1.1.20  dependency failed
+│  │     ╰─ ✗ python3.14-hid-parser-0.1.0  failed
+│  ╰─ ⏸ etc
+│     ╰─ ⏸ system-units
+│        ╰─ ⏸ unit-home-manager-madhanraj-x2dofficial.service
+│           ╰─ ⏸ home-manager-generation
+│              ╰─ ⏸ home-manager-path
+│                 ├─ ✗ aider-chat-playwright-browser-help-bedrock-0.86.1  failed
+│                 ├─ ✗ platformio-6.2.0  dependency failed
+│                 │  ╰─ ✗ platformio-6.2.0  dependency failed
+│                 │     ╰─ ✗ python3.14-marshmallow-3.26.1  failed
+│                 ├─ ✗ proton-vpn-4.22.0  failed
+│                 ├─ ✗ gnome-builder-50.0  failed
+│                 ├─ ✗ davinci-resolve-21.2.2  dependency failed
+│                 │  ╰─ ✗ davinci-resolve-21.2.2  failed
+│                 ├─ ⏸ caelestia-shell-1.0.0
+
+│  │  ├─ ✗ python3.14-semgrep-1.180.0  failed
+│  │  ├─ ✗ solaar-1.1.20  dependency failed
+│  │  │  ╰─ ✗ python3.14-hid-parser-0.1.0  failed
+│  │  ╰─ ⏵ papers-51.1                               ────────────────╺━━━╸───────  (configurePhase)  ⏱ 2m34s  (blocks 17)
+│  ╰─ ⏸ etc
+│     ╰─ ⏸ system-units
+│        ╰─ ⏸ unit-home-manager-madhanraj-x2dofficial.service
+│           ╰─ ⏸ home-manager-generation
+│              ╰─ ⏸ home-manager-path
+│                 ├─ ✗ handbrake-1.11.2  dependency failed
+│                 │  ╰─ ✗ ffmpeg-full-8.1.4  failed
+│                 ├─ ✗ platformio-6.2.0  dependency failed
+│                 │  ╰─ ✗ platformio-6.2.0  dependency failed
+│                 │     ╰─ ✗ python3.14-marshmallow-3.26.1  failed
+│                 ├─ ✗ proton-vpn-4.22.0  failed

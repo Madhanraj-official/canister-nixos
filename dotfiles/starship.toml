@@ -1,0 +1,266 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+palette = "noctalia"
+
+
+
+
+format = """
+[](color_orange)\
+$username\
+[](bg:color_yellow fg:color_orange)\
+$hostname\
+[](bg:color_aqua fg:color_yellow)\
+$directory\
+[](bg:color_blue fg:color_aqua)\
+$time\
+[](bg:color_bg3 fg:color_blue)\
+$battery\
+[](fg:color_bg3)\
+$line_break\
+$character\
+"""
+
+right_format = """
+[](fg:color_yellow)\
+$cmd_duration\
+[](bg:color_red fg:color_yellow)\
+$status\
+[](bg:color_green fg:color_red)\
+$git_branch\
+$git_status\
+[](bg:color_aqua fg:color_green)\
+$direnv\
+$nix_shell\
+$conda\
+$pixi\
+$mise\
+[](bg:color_bg3 fg:color_aqua)\
+$custom.proj_env \
+[](fg:color_bg3)\
+"""
+
+add_newline = true
+command_timeout = 1500
+scan_timeout = 60
+
+
+[palettes.gruvbox_dark]
+color_fg0 = '#fbf1c7'
+color_bg0 = '#282828'
+color_bg1 = '#3c3836'
+color_bg2 = '#504945'
+color_bg3 = '#665c54'
+color_blue = '#458588'
+color_aqua = '#689d6a'
+color_green = '#98971a'
+color_green_bright = '#b8bb26'
+color_orange = '#d65d0e'
+color_orange_bright = '#fe8019'
+color_red = '#cc241d'
+color_red_bright = '#fb4934'
+color_yellow = '#d79921'
+color_yellow_bright = '#fabd2f'
+
+[username]
+show_always = true
+style_user = "bg:color_orange fg:color_fg0 bold"
+style_root = "bg:color_orange fg:color_red_bright bold"
+format = '[ $user ]($style)'
+
+[hostname]
+ssh_only = false
+style = "bg:color_yellow fg:color_fg0 bold"
+format = '[ $hostname ]($style)'
+disabled = false
+
+[directory]
+style = "bg:color_aqua fg:color_fg0 bold"
+format = "[ 󰉋 $path ]($style)[$read_only]($read_only_style)"
+truncation_length = 1
+truncation_symbol = ""
+truncate_to_repo = false
+fish_style_pwd_dir_length = 0
+home_symbol = "~"
+read_only = " 󰌾"
+read_only_style = "bg:color_aqua fg:color_red"
+
+[time]
+disabled = false
+time_format = "%R"
+style = "bg:color_blue fg:color_fg0 bold"
+format = '[ $time ]($style)'
+utc_time_offset = "local"
+
+[battery]
+disabled = false
+format = "[ $symbol$percentage ]($style)"
+
+[[battery.display]]
+threshold = 15
+style = "bg:color_bg3 fg:color_red_bright bold"
+charging_symbol = "󰂄"
+discharging_symbol = "󰂃"
+
+[[battery.display]]
+threshold = 50
+style = "bg:color_bg3 fg:color_yellow_bright bold"
+charging_symbol = "󰂋"
+discharging_symbol = "󰁾"
+
+[[battery.display]]
+threshold = 100
+style = "bg:color_bg3 fg:color_green_bright bold"
+charging_symbol = "󰂅"
+discharging_symbol = "󰁹"
+
+[line_break]
+disabled = false
+
+[character]
+disabled = false
+success_symbol = '[❯](bold color_green_bright)'
+error_symbol = '[❯](bold color_red_bright)'
+vimcmd_symbol = '[❮](bold color_green_bright)'
+vimcmd_replace_one_symbol = '[❮](bold color_orange_bright)'
+vimcmd_replace_symbol = '[❮](bold color_orange_bright)'
+vimcmd_visual_symbol = '[❮](bold color_yellow_bright)'
+
+[cmd_duration]
+min_time = 500
+style = "bg:color_yellow fg:color_fg0 bold"
+format = '[ 󱦟 took $duration ]($style)'
+show_milliseconds = false
+
+[status]
+style = "bg:color_red fg:color_fg0 bold"
+symbol = "✘"
+success_symbol = "✔"
+format = '[ $symbol $common_meaning ]($style)'
+map_symbol = true
+disabled = false
+
+[git_branch]
+symbol = "󰊢"
+style = "bg:color_green fg:color_fg0 bold"
+format = '[ $symbol $branch(:$remote_branch) ]($style)'
+truncation_length = 20
+truncation_symbol = "…"
+
+[git_status]
+style = "bg:color_green fg:color_fg0 bold"
+format = '[($all_status$ahead_behind )]($style)'
+conflicted = "🏳"
+ahead = "⇡${count}"
+behind = "⇣${count}"
+diverged = "⇕⇡${ahead_count}⇣${behind_count}"
+up_to_date = "✓"
+untracked = "?${count}"
+stashed = "*${count}"
+modified = "!${count}"
+staged = "+${count}"
+renamed = "»${count}"
+deleted = "✘${count}"
+
+[direnv]
+symbol = "󰚌"
+style = "bg:color_aqua fg:color_fg0 bold"
+format = '[ $symbol $loaded/$allowed ]($style)'
+disabled = false
+detect_files = [".envrc"]
+
+[nix_shell]
+symbol = "󱄅"
+style = "bg:color_aqua fg:color_fg0 bold"
+format = '[ $symbol $state( \($name\)) ]($style)'
+impure_msg = "impure"
+pure_msg = "pure"
+unknown_msg = "unknown"
+
+[conda]
+symbol = "🅒"
+style = "bg:color_aqua fg:color_fg0 bold"
+format = '[ $symbol $environment ]($style)'
+ignore_base = true
+
+[pixi]
+symbol = "󰏗"
+style = "bg:color_aqua fg:color_fg0 bold"
+format = '[ $symbol( $version)( $environment) ]($style)'
+show_default_environment = false
+
+[mise]
+symbol = "󱄅"
+style = "bg:color_aqua fg:color_fg0 bold"
+format = '[ $symbol( $version) ]($style)'
+disabled = false
+
+[custom.proj_env]
+description = "Project environment"
+command = '''
+v="${ENVIRONMENT:-${APP_ENV:-${NODE_ENV:-${DEPLOY_ENV:-$ENV}}}}"
+
+case "$v" in
+prod*|production)
+printf "production"
+;;
+stag*|staging)
+printf "staging"
+;;
+dev*|development)
+printf "development"
+;;
+test*|testing|qa)
+printf "testing"
+;;
+esac
+'''
+when = '''test -n "${ENVIRONMENT:-${APP_ENV:-${NODE_ENV:-${DEPLOY_ENV:-$ENV}}}}"'''
+shell = ["bash", "--noprofile", "--norc"]
+symbol = "󰚌"
+style = "bg fg bold"
+format = ' $symbol $output '
+disabled = false
+
+# >>> NOCTALIA STARSHIP PALETTE >>>
+# Noctalia Starship Palette
+# Generated by Noctalia - do not edit manually
+
+[palettes.noctalia]
+# Standard colors
+blue      = "#458588"
+red       = "#cc241d"
+green     = "#98971a"
+yellow    = "#d79921"
+cyan      = "#689d6a"
+magenta   = "#b16286"
+white     = "#a89984"
+black     = "#282828"
+
+# Extended palette (Catppuccin-compatible names)
+rosewater = "#fabd2f"
+flamingo  = "#fb4934"
+pink      = "#d3869b"
+mauve     = "#b16286"
+maroon    = "#fb4934"
+peach     = "#fabd2f"
+teal      = "#689d6a"
+sky       = "#8ec07c"
+sapphire  = "#83a598"
+lavender  = "#d3869b"
+
+# Text shades
+text      = "#ebdbb2"
+subtext1  = "#a89984"
+subtext0  = "#928374"
+
+# Surface shades
+overlay2  = "#928374"
+overlay1  = "#928374"
+overlay0  = "#282828"
+surface2  = "#282828"
+surface1  = "#282828"
+surface0  = "#282828"
+base      = "#282828"
+mantle    = "#282828"
+crust     = "#282828"
+# <<< NOCTALIA STARSHIP PALETTE <<<

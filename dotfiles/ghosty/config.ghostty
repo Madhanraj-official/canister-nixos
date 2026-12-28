@@ -1,0 +1,146 @@
+# ============================================================
+# GHOSTTY CONFIG
+# ============================================================
+
+# Theme
+theme = gruvbox
+
+# Font
+font-family = JetBrains Mono
+font-size = 12.5
+
+# Window
+window-padding-x = 10
+window-padding-y = 10
+
+# Transparency
+background-opacity = 0.30
+
+# Cursor
+cursor-style = block
+
+# Scrollback
+scrollback-limit = 10000
+
+# Shell integration
+shell-integration = detect
+
+# URL
+link-url = true
+
+
+# ============================================================
+# LEADER
+# ============================================================
+
+# Alt+A as leader
+keybind = alt+a=unbind
+
+
+# ============================================================
+# TABS
+# ============================================================
+
+keybind = alt+a>t=new_tab
+keybind = alt+a>w=close_tab
+
+keybind = alt+a>right=next_tab
+keybind = alt+a>left=previous_tab
+
+keybind = alt+a>shift+right=move_tab:right
+keybind = alt+a>shift+left=move_tab:left
+
+
+# ============================================================
+# TAB 1-9
+# ============================================================
+
+keybind = alt+a>1=goto_tab:1
+keybind = alt+a>2=goto_tab:2
+keybind = alt+a>3=goto_tab:3
+keybind = alt+a>4=goto_tab:4
+keybind = alt+a>5=goto_tab:5
+keybind = alt+a>6=goto_tab:6
+keybind = alt+a>7=goto_tab:7
+keybind = alt+a>8=goto_tab:8
+keybind = alt+a>9=goto_tab:9
+
+
+# ============================================================
+# WINDOWS / SPLITS
+# ============================================================
+
+keybind = alt+a>enter=new_window
+keybind = alt+a>n=new_split:right
+keybind = alt+a>q=close_surface
+
+
+# ============================================================
+# NAVIGATION
+# ============================================================
+
+keybind = alt+a>h=goto_split:left
+keybind = alt+a>j=goto_split:down
+keybind = alt+a>k=goto_split:up
+keybind = alt+a>l=goto_split:right
+
+
+# ============================================================
+# RESIZE
+# ============================================================
+
+keybind = alt+a>shift+h=resize_split:left,10
+keybind = alt+a>shift+j=resize_split:down,10
+keybind = alt+a>shift+k=resize_split:up,10
+keybind = alt+a>shift+l=resize_split:right,10
+
+
+# ============================================================
+# SPLIT MANAGEMENT
+# ============================================================
+
+keybind = alt+a>s=toggle_split_zoom
+
+keybind = alt+a>r=equalize_splits
+
+
+# ============================================================
+# COPY / PASTE
+# ============================================================
+
+keybind = alt+a>c=copy_to_clipboard
+keybind = alt+a>v=paste_from_clipboard
+
+
+# ============================================================
+# FONT
+# ============================================================
+
+keybind = alt+a>plus=increase_font_size
+keybind = alt+a>minus=decrease_font_size
+keybind = alt+a>0=reset_font_size
+
+
+# ============================================================
+# SCROLLING
+# ============================================================
+
+keybind = alt+a>u=scroll_page_up
+keybind = alt+a>d=scroll_page_down
+
+keybind = alt+a>home=scroll_to_top
+keybind = alt+a>end=scroll_to_bottom
+
+
+# ============================================================
+# SEARCH
+# ============================================================
+
+keybind = alt+a>f=search:all
+
+
+# ============================================================
+# RELOAD
+# ============================================================
+
+keybind = alt+a>r=reload_config

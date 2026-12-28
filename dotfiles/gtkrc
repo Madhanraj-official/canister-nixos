@@ -1,0 +1,7 @@
+# GTK 2 theme configuration
+
+include "/home/madhanraj-official/.themes/Gruvbox-Dark-Green/gtk-2.0/gtkrc"
+
+gtk-theme-name="Gruvbox-Dark-Green"
+gtk-cursor-theme-name = "GoogleDot-Black"
+gtk-cursor-theme-size = 24
