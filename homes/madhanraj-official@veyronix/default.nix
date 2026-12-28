@@ -1,6 +1,6 @@
 {}: let
   username = "madhanraj-official";
-  version = "26.05";
+  version = "26.11";
   arch = "x86_64";
   hostname = "veyronix";
   os = "linux";
